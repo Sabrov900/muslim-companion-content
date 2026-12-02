@@ -1,0 +1,4260 @@
+{
+  "version": 1,
+  "catalogVersion": "warsh-da804422acbb0d2a",
+  "catalogSha256": "ab4fe4c3af8746e123b096f19d9ab733ef3be725394f862f1974336ce8735c5a",
+  "baseUrl": "https://github.com/Sabrov900/muslim-companion-content/releases/download/content-v1/",
+  "reciters": {
+    "husary-warsh-murattal": [
+      {
+        "surah": 1,
+        "file": "husary-warsh-murattal-001.mp3",
+        "bytes": 473723,
+        "sha256": "182bd7ad3599923bf74d050e200c8805f9f56cdd1384d822752ee8924b6c7258",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/001.mp3"
+      },
+      {
+        "surah": 2,
+        "file": "husary-warsh-murattal-002.mp3",
+        "bytes": 99486582,
+        "sha256": "fb2fecc8ec5e77acb2e8a5a8fc0e1e9e21833e7abde2487b52da83ddbeb44b3e",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/002.mp3"
+      },
+      {
+        "surah": 3,
+        "file": "husary-warsh-murattal-003.mp3",
+        "bytes": 58665760,
+        "sha256": "ea6ea9cb12a39c665fc8d7e98f405c599148e5a00954e43ad9ae7941727c9397",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/003.mp3"
+      },
+      {
+        "surah": 4,
+        "file": "husary-warsh-murattal-004.mp3",
+        "bytes": 62791853,
+        "sha256": "a5588373473676a3dd7a31394512316aedf9aeb5cab1f54b3ceeed8b9d08656e",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/004.mp3"
+      },
+      {
+        "surah": 5,
+        "file": "husary-warsh-murattal-005.mp3",
+        "bytes": 48199646,
+        "sha256": "42b6b3b2306ba81f4ba84dde61c0d3988433004b1657cb64301d32efbd7cf8c5",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/005.mp3"
+      },
+      {
+        "surah": 6,
+        "file": "husary-warsh-murattal-006.mp3",
+        "bytes": 47637489,
+        "sha256": "9b243ce1b77b381ad3be8516320b2dbac64e78eb8fe90c4a36b755f14b03c5c2",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/006.mp3"
+      },
+      {
+        "surah": 7,
+        "file": "husary-warsh-murattal-007.mp3",
+        "bytes": 52449035,
+        "sha256": "7799e192ffa5175b312163b1034987decbf9f5b110e0521462f95c94a17a4ea1",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/007.mp3"
+      },
+      {
+        "surah": 8,
+        "file": "husary-warsh-murattal-008.mp3",
+        "bytes": 20918612,
+        "sha256": "7913b34255507746494369a717da32af487aa2140fcf726502fafb14615c3097",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/008.mp3"
+      },
+      {
+        "surah": 9,
+        "file": "husary-warsh-murattal-009.mp3",
+        "bytes": 41539048,
+        "sha256": "16d0653500c42c7df9ca47f656867a96c0bec35882a811f515870b699e521f3f",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/009.mp3"
+      },
+      {
+        "surah": 10,
+        "file": "husary-warsh-murattal-010.mp3",
+        "bytes": 30650889,
+        "sha256": "fc1cdfe76db612180084af91970bd8d876c77cce75efa27696ac122556acdf8d",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/010.mp3"
+      },
+      {
+        "surah": 11,
+        "file": "husary-warsh-murattal-011.mp3",
+        "bytes": 32052109,
+        "sha256": "d4bf8dd077bd69697b3dcae8b4ea14097980a1c02f10e80b8d2cb079917c92f2",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/011.mp3"
+      },
+      {
+        "surah": 12,
+        "file": "husary-warsh-murattal-012.mp3",
+        "bytes": 29324091,
+        "sha256": "31cafbb43bbf9442da234247ef1f5df042b1c2be3b2277a961978408e54e774a",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/012.mp3"
+      },
+      {
+        "surah": 13,
+        "file": "husary-warsh-murattal-013.mp3",
+        "bytes": 13540378,
+        "sha256": "d3e4a9d3636cd2c93935a6f8b1c7588dc2adb9631816653513b97d9915d50d50",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/013.mp3"
+      },
+      {
+        "surah": 14,
+        "file": "husary-warsh-murattal-014.mp3",
+        "bytes": 14573887,
+        "sha256": "3e2bac4ac81f8ea9527d396d7291bbcb1e080814618d08edb01c2c62e2cadb54",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/014.mp3"
+      },
+      {
+        "surah": 15,
+        "file": "husary-warsh-murattal-015.mp3",
+        "bytes": 11508574,
+        "sha256": "b0f2c93e740116e8ce19d10ed110a569c6bddc599fa7f5262b5ce23202cd71a7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/015.mp3"
+      },
+      {
+        "surah": 16,
+        "file": "husary-warsh-murattal-016.mp3",
+        "bytes": 29196293,
+        "sha256": "237873edd502449b1f13568f54fd78506deb2d30b3f645cbf115586884cd9563",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/016.mp3"
+      },
+      {
+        "surah": 17,
+        "file": "husary-warsh-murattal-017.mp3",
+        "bytes": 24739176,
+        "sha256": "9c6441f1c6f039b46d5b8cb25125997f20869e8129281d0f85cd95342b1fd6de",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/017.mp3"
+      },
+      {
+        "surah": 18,
+        "file": "husary-warsh-murattal-018.mp3",
+        "bytes": 24391852,
+        "sha256": "2251fd36e19cf8a3f22d1e561712424a65733bd75def93b56a3fddf8cc820664",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/018.mp3"
+      },
+      {
+        "surah": 19,
+        "file": "husary-warsh-murattal-019.mp3",
+        "bytes": 14364592,
+        "sha256": "b29a09326804b7f5f13cd94a8a7362e597409907f85f440bcc7d973faf5c400f",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/019.mp3"
+      },
+      {
+        "surah": 20,
+        "file": "husary-warsh-murattal-020.mp3",
+        "bytes": 20581317,
+        "sha256": "6945086ae593fa4f5c5a51df52e62178446ce17baffdecb86a99ff0580d1603b",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/020.mp3"
+      },
+      {
+        "surah": 21,
+        "file": "husary-warsh-murattal-021.mp3",
+        "bytes": 20180498,
+        "sha256": "95db51ca611ca051bd66308c6e6ecc43322584a14a4ee42c4e75a178031ab834",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/021.mp3"
+      },
+      {
+        "surah": 22,
+        "file": "husary-warsh-murattal-022.mp3",
+        "bytes": 20643594,
+        "sha256": "92b232eccd7644eba0e9dbc698f47a1854ca566855e9d10471e431306d6543e2",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/022.mp3"
+      },
+      {
+        "surah": 23,
+        "file": "husary-warsh-murattal-023.mp3",
+        "bytes": 17887987,
+        "sha256": "286880392c0f6610cf5ccfb3e9e1d78bf5639ccff3b241d3dafd2f5c695d79d7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/023.mp3"
+      },
+      {
+        "surah": 24,
+        "file": "husary-warsh-murattal-024.mp3",
+        "bytes": 22032472,
+        "sha256": "deedadd4a398ca5b1920674566b5b171eb223594e29cefbccd844fbafbcf3170",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/024.mp3"
+      },
+      {
+        "surah": 25,
+        "file": "husary-warsh-murattal-025.mp3",
+        "bytes": 14681820,
+        "sha256": "e58e65c7c707b032c4c323e67918c9d66584fc45909c1f75abebe2e992a795c7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/025.mp3"
+      },
+      {
+        "surah": 26,
+        "file": "husary-warsh-murattal-026.mp3",
+        "bytes": 22882707,
+        "sha256": "90033ccd43856247907fffcb21ea5d20056f1b3bd22820dc0381d2590664e1b5",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/026.mp3"
+      },
+      {
+        "surah": 27,
+        "file": "husary-warsh-murattal-027.mp3",
+        "bytes": 20036712,
+        "sha256": "660e8c679d9f5a2907603019d2fec42d70171969b8a68dea241248a5b054deff",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/027.mp3"
+      },
+      {
+        "surah": 28,
+        "file": "husary-warsh-murattal-028.mp3",
+        "bytes": 23509959,
+        "sha256": "87313acd48f4a591a23bc3e8a04a88f5bba2534f678de4e6fa5632765fb39c82",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/028.mp3"
+      },
+      {
+        "surah": 29,
+        "file": "husary-warsh-murattal-029.mp3",
+        "bytes": 16762847,
+        "sha256": "054c258d47b9e6591c0fc8bb61a19ef250e571e1efc2303bfcd876eff1dbe410",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/029.mp3"
+      },
+      {
+        "surah": 30,
+        "file": "husary-warsh-murattal-030.mp3",
+        "bytes": 13219386,
+        "sha256": "c1aac7a695f279ef142a018799badc983a5cf7d60410e9f7e04d5b30f24abbfc",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/030.mp3"
+      },
+      {
+        "surah": 31,
+        "file": "husary-warsh-murattal-031.mp3",
+        "bytes": 8570842,
+        "sha256": "080a3587abea36d6301676f99e3dde2e262d17c8f4c66432b4849189bb2f3bd7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/031.mp3"
+      },
+      {
+        "surah": 32,
+        "file": "husary-warsh-murattal-032.mp3",
+        "bytes": 6369037,
+        "sha256": "1412121108368dce611e769572b154a4efad644bd590458f0999f316d5e5dd22",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/032.mp3"
+      },
+      {
+        "surah": 33,
+        "file": "husary-warsh-murattal-033.mp3",
+        "bytes": 21554747,
+        "sha256": "a266ea5a5d69946b94aefebd7caeb3b29ea459757d696b63e36185cb37d42337",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/033.mp3"
+      },
+      {
+        "surah": 34,
+        "file": "husary-warsh-murattal-034.mp3",
+        "bytes": 13572559,
+        "sha256": "0a1949e1c877bb8a77e0d4a54c5cb27667374131b06bd2833e90a1a366f5f429",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/034.mp3"
+      },
+      {
+        "surah": 35,
+        "file": "husary-warsh-murattal-035.mp3",
+        "bytes": 11871883,
+        "sha256": "3baa14619dc6362fa4a10f015d045a0b1636e3a71bde0ef9d404521afe59f3e2",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/035.mp3"
+      },
+      {
+        "surah": 36,
+        "file": "husary-warsh-murattal-036.mp3",
+        "bytes": 11421325,
+        "sha256": "de1016e690f4f0218184fe451dbc5d88bacffd443a427088e8cb657a03f47b26",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/036.mp3"
+      },
+      {
+        "surah": 37,
+        "file": "husary-warsh-murattal-037.mp3",
+        "bytes": 15559641,
+        "sha256": "22c4b018f5f901c69bf560ebea679e361b5bb5e583bbe56044b8eedff919e03b",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/037.mp3"
+      },
+      {
+        "surah": 38,
+        "file": "husary-warsh-murattal-038.mp3",
+        "bytes": 11259147,
+        "sha256": "9aa2a21f84b16b81280d0d7093b7a504b5192d783f93f367c70fd2142378f0c8",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/038.mp3"
+      },
+      {
+        "surah": 39,
+        "file": "husary-warsh-murattal-039.mp3",
+        "bytes": 17666154,
+        "sha256": "d4abc4e54d45f14e8a3decdd5076e5a9d282ad6eecc6f3f89cf4723f24b10cbd",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/039.mp3"
+      },
+      {
+        "surah": 40,
+        "file": "husary-warsh-murattal-040.mp3",
+        "bytes": 20102436,
+        "sha256": "841fb8ba199cc962275c9454a05be4b9017baaf91e2633e08d7448e024dc054f",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/040.mp3"
+      },
+      {
+        "surah": 41,
+        "file": "husary-warsh-murattal-041.mp3",
+        "bytes": 12676875,
+        "sha256": "07f08f993cfa37031f3433f226b2ec04d25f551a3aa7eabab6b272ad11f45dd0",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/041.mp3"
+      },
+      {
+        "surah": 42,
+        "file": "husary-warsh-murattal-042.mp3",
+        "bytes": 13626162,
+        "sha256": "7c1ad27f28872f77c3d91c021fd82fffee12a36add2a805d93b90ace85c30e1c",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/042.mp3"
+      },
+      {
+        "surah": 43,
+        "file": "husary-warsh-murattal-043.mp3",
+        "bytes": 13633998,
+        "sha256": "cc0e79c504ac184e7ad4fd81d77c979c4ad9da6b56b94574a0fdfccd722e66d6",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/043.mp3"
+      },
+      {
+        "surah": 44,
+        "file": "husary-warsh-murattal-044.mp3",
+        "bytes": 5712940,
+        "sha256": "88619235733fa059c9d904e47bbdd8588bb8e27969fbcc6f42f1ecf92c7e7b34",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/044.mp3"
+      },
+      {
+        "surah": 45,
+        "file": "husary-warsh-murattal-045.mp3",
+        "bytes": 7636807,
+        "sha256": "09405b32a6913aa32b46fc709fb4c60ce2983e787d979137b96a50453a9830f8",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/045.mp3"
+      },
+      {
+        "surah": 46,
+        "file": "husary-warsh-murattal-046.mp3",
+        "bytes": 11254242,
+        "sha256": "cada6bc24808c2ee5fb4d26baa2661f0467428b747f3cfff248de7c19aef3ef3",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/046.mp3"
+      },
+      {
+        "surah": 47,
+        "file": "husary-warsh-murattal-047.mp3",
+        "bytes": 9528489,
+        "sha256": "cb3db3e5bcbb1e025b460a1b75c8fda5732699ae4a4ce4fa67082336036d1409",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/047.mp3"
+      },
+      {
+        "surah": 48,
+        "file": "husary-warsh-murattal-048.mp3",
+        "bytes": 8915242,
+        "sha256": "e83acba8b8f8bf90c5c07988210aec70fcb5a4d49497d0414ac361b6cba364c3",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/048.mp3"
+      },
+      {
+        "surah": 49,
+        "file": "husary-warsh-murattal-049.mp3",
+        "bytes": 6099872,
+        "sha256": "4a1d21ecf0a5216ad1f36c7c862cb7241fb4ebf1af2ff0ef2ca4fdf020b004fe",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/049.mp3"
+      },
+      {
+        "surah": 50,
+        "file": "husary-warsh-murattal-050.mp3",
+        "bytes": 5655574,
+        "sha256": "c8d4c2d2f9b0731588f3a76dfbc38422a11e405590a605e681557f256a0e1519",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/050.mp3"
+      },
+      {
+        "surah": 51,
+        "file": "husary-warsh-murattal-051.mp3",
+        "bytes": 6355245,
+        "sha256": "fd5a8694486f49942caa01c9cafb0a3b99145081e7244b1311888760d56c6026",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/051.mp3"
+      },
+      {
+        "surah": 52,
+        "file": "husary-warsh-murattal-052.mp3",
+        "bytes": 5629663,
+        "sha256": "ee4643a59d6b3cb1e6a6060e32558fe97d7f78f1c084cef9db5696a34f566a7c",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/052.mp3"
+      },
+      {
+        "surah": 53,
+        "file": "husary-warsh-murattal-053.mp3",
+        "bytes": 5809387,
+        "sha256": "de2c1a8c1cbb06cd8d694d43c69b66bc7d7077f87c5a19219f69f7b22a63e423",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/053.mp3"
+      },
+      {
+        "surah": 54,
+        "file": "husary-warsh-murattal-054.mp3",
+        "bytes": 5837299,
+        "sha256": "87915942abcf903164e7e211ac40081a568ec81aca91bf0c5cc467edff37aef6",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/054.mp3"
+      },
+      {
+        "surah": 55,
+        "file": "husary-warsh-murattal-055.mp3",
+        "bytes": 7920083,
+        "sha256": "47df3ddc9851bf2b0870b58ec28aa554563c619d0c47924dc508b2a4893ccce9",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/055.mp3"
+      },
+      {
+        "surah": 56,
+        "file": "husary-warsh-murattal-056.mp3",
+        "bytes": 8069295,
+        "sha256": "5793fbecf1f32ce4d017b9b16d0e154e363b646d5e99b054d406bddee7d2b675",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/056.mp3"
+      },
+      {
+        "surah": 57,
+        "file": "husary-warsh-murattal-057.mp3",
+        "bytes": 9444379,
+        "sha256": "02622e39986796a76679800c57d90dee75ebeccc2cdae4a613594501212a0932",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/057.mp3"
+      },
+      {
+        "surah": 58,
+        "file": "husary-warsh-murattal-058.mp3",
+        "bytes": 7936804,
+        "sha256": "74d2b25c44215ee14bc7fda3216cf6f9a3c1a10d809c0ccac76bc245df4afcae",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/058.mp3"
+      },
+      {
+        "surah": 59,
+        "file": "husary-warsh-murattal-059.mp3",
+        "bytes": 7542247,
+        "sha256": "6a307577dd1859c972e1fd93a39e532ac5bdca9cae5853ff22dc0697b234be64",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/059.mp3"
+      },
+      {
+        "surah": 60,
+        "file": "husary-warsh-murattal-060.mp3",
+        "bytes": 6559992,
+        "sha256": "fa015d4a22fbd33cc8e9ee46be71f23dd5e36fcd501dc413dad6fdbaa27566ff",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/060.mp3"
+      },
+      {
+        "surah": 61,
+        "file": "husary-warsh-murattal-061.mp3",
+        "bytes": 3816919,
+        "sha256": "94179ca10c6103b2713247bb713512490b91574c78c990e8dfe6dedbe58ca1d3",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/061.mp3"
+      },
+      {
+        "surah": 62,
+        "file": "husary-warsh-murattal-062.mp3",
+        "bytes": 3003630,
+        "sha256": "affc5e342498fe8337c91cf548996422ac17bac2b917a5ed3c6a21e33f5f7ae1",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/062.mp3"
+      },
+      {
+        "surah": 63,
+        "file": "husary-warsh-murattal-063.mp3",
+        "bytes": 3327132,
+        "sha256": "17a90da6bbb58a3cad572f3ee030d3f6f8dd4ec8809f1a7fc035b44fe2ae4090",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/063.mp3"
+      },
+      {
+        "surah": 64,
+        "file": "husary-warsh-murattal-064.mp3",
+        "bytes": 4563817,
+        "sha256": "6420193bc7bd8ea3c9e1acef9bb36fee4d0fb8efda88c5245db425ab8125d7c5",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/064.mp3"
+      },
+      {
+        "surah": 65,
+        "file": "husary-warsh-murattal-065.mp3",
+        "bytes": 4372388,
+        "sha256": "436b73f622f44df8413463febce1f9b206ce7ef62aedc21daa13d9420c277088",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/065.mp3"
+      },
+      {
+        "surah": 66,
+        "file": "husary-warsh-murattal-066.mp3",
+        "bytes": 4659945,
+        "sha256": "2823227ea70e13f477f56c731e74a956169d617726d57becac1e377b5fa883c6",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/066.mp3"
+      },
+      {
+        "surah": 67,
+        "file": "husary-warsh-murattal-067.mp3",
+        "bytes": 5196235,
+        "sha256": "862d13005285fd7f750e7e6ad43aa3923baa734600efa144b4e07f7c94bfa863",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/067.mp3"
+      },
+      {
+        "surah": 68,
+        "file": "husary-warsh-murattal-068.mp3",
+        "bytes": 5329479,
+        "sha256": "6cdfa7ac18e302eeb5c3371b091c80518b3e20b1e180b98ffd8f8848d07b67f6",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/068.mp3"
+      },
+      {
+        "surah": 69,
+        "file": "husary-warsh-murattal-069.mp3",
+        "bytes": 4549186,
+        "sha256": "f1ba335ed0f8a110f55774bd5c81664737de2be0455a93bf9041f77b8df90625",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/069.mp3"
+      },
+      {
+        "surah": 70,
+        "file": "husary-warsh-murattal-070.mp3",
+        "bytes": 3799368,
+        "sha256": "8a326ef6c802b3d9442fc04c56c2d91ce7deb64579478e63e4f2f662834fb47e",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/070.mp3"
+      },
+      {
+        "surah": 71,
+        "file": "husary-warsh-murattal-071.mp3",
+        "bytes": 3779874,
+        "sha256": "59f38652f43785ad692503c2590bf7620655e9f2e6b57f3474b8a25aac2487ea",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/071.mp3"
+      },
+      {
+        "surah": 72,
+        "file": "husary-warsh-murattal-072.mp3",
+        "bytes": 4123022,
+        "sha256": "af0da17646ba4a5b01f58e322117ec68346f3ab9cef02f993a06468a3c77ecf3",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/072.mp3"
+      },
+      {
+        "surah": 73,
+        "file": "husary-warsh-murattal-073.mp3",
+        "bytes": 3144484,
+        "sha256": "d5e3bba8db41ad812fdb4014f6939935e458dd0adfbde0ba70f10eab2446dc47",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/073.mp3"
+      },
+      {
+        "surah": 74,
+        "file": "husary-warsh-murattal-074.mp3",
+        "bytes": 4358758,
+        "sha256": "a14d97e53a7093ef9e8756dd02b0284fd4b5572923658e70599ebafe85d3f8c6",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/074.mp3"
+      },
+      {
+        "surah": 75,
+        "file": "husary-warsh-murattal-075.mp3",
+        "bytes": 2637080,
+        "sha256": "d3976f465a225bfe433a3708623285ab529303762ca1d2eaa7d9a77c8147e1fd",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/075.mp3"
+      },
+      {
+        "surah": 76,
+        "file": "husary-warsh-murattal-076.mp3",
+        "bytes": 4328658,
+        "sha256": "328853d0f86c65f0695cc4862f590e4b395c27c10c713f289b7c0a185e7dfdf1",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/076.mp3"
+      },
+      {
+        "surah": 77,
+        "file": "husary-warsh-murattal-077.mp3",
+        "bytes": 3493061,
+        "sha256": "fe55f20f210c19f1b8383e2143edd0fe469ef14d592532b0ca0508dd468ff3a7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/077.mp3"
+      },
+      {
+        "surah": 78,
+        "file": "husary-warsh-murattal-078.mp3",
+        "bytes": 3390658,
+        "sha256": "99a1af06ddc6719f95cbe41a96ee7554ca963167ee2ec1134a225ec2d543ab70",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/078.mp3"
+      },
+      {
+        "surah": 79,
+        "file": "husary-warsh-murattal-079.mp3",
+        "bytes": 3962294,
+        "sha256": "24dd20e5110d13622aa4c2de1f91b163f666417f29bd2bea0f864d319f3e30ac",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/079.mp3"
+      },
+      {
+        "surah": 80,
+        "file": "husary-warsh-murattal-080.mp3",
+        "bytes": 2434365,
+        "sha256": "08028c3b7dcf630983444ee1f58e2dca032e0a1360c4fa0bebe4d2a6eadcef29",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/080.mp3"
+      },
+      {
+        "surah": 81,
+        "file": "husary-warsh-murattal-081.mp3",
+        "bytes": 1707119,
+        "sha256": "246c0874623d0b5bdc7d6ea731c469a620c67e3749bb9b85b1fe560ccb7d4ccc",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/081.mp3"
+      },
+      {
+        "surah": 82,
+        "file": "husary-warsh-murattal-082.mp3",
+        "bytes": 1394069,
+        "sha256": "d67562eb05f5a4a3a593c3c6f5e3d7147716c156c25d82dc14afbde2a2e0a201",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/082.mp3"
+      },
+      {
+        "surah": 83,
+        "file": "husary-warsh-murattal-083.mp3",
+        "bytes": 3275306,
+        "sha256": "a2ca839e0b2914dc70fecba56acd9711c420fa1c3a08a65a2287cb8ed0d53ed1",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/083.mp3"
+      },
+      {
+        "surah": 84,
+        "file": "husary-warsh-murattal-084.mp3",
+        "bytes": 1939925,
+        "sha256": "3f349da29efe14df4273b0829b49524c4c6cfb9e5943e6d6f9ce4b3aa2b34821",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/084.mp3"
+      },
+      {
+        "surah": 85,
+        "file": "husary-warsh-murattal-085.mp3",
+        "bytes": 1906485,
+        "sha256": "abb01d7f5e40436f7e99c5fd3d6ad3e32ea3b9b263018e4fdb14074c9f00cb43",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/085.mp3"
+      },
+      {
+        "surah": 86,
+        "file": "husary-warsh-murattal-086.mp3",
+        "bytes": 1088121,
+        "sha256": "4d9072d2684d8e165cfb1137b09110ff046a19b7448a62f887aeec405d90fde0",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/086.mp3"
+      },
+      {
+        "surah": 87,
+        "file": "husary-warsh-murattal-087.mp3",
+        "bytes": 1248616,
+        "sha256": "9c3027b6def050e99d8e587c4e62c2e94f3b3d83ea1d968f308d9c8f0a4e42a9",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/087.mp3"
+      },
+      {
+        "surah": 88,
+        "file": "husary-warsh-murattal-088.mp3",
+        "bytes": 1574629,
+        "sha256": "91dc2b360040d34ec1438cded5629315166d30932bb795c6ca11d46836d0d193",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/088.mp3"
+      },
+      {
+        "surah": 89,
+        "file": "husary-warsh-murattal-089.mp3",
+        "bytes": 2436038,
+        "sha256": "0e9b6c69ea022cd7834839e5444780a0dff965ff17cb65eb001f01c5a6f759a4",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/089.mp3"
+      },
+      {
+        "surah": 90,
+        "file": "husary-warsh-murattal-090.mp3",
+        "bytes": 1389887,
+        "sha256": "7b352ead676d466e97ae655d5f03a2487117e6d19dfc0540cebef1c3fd3242ae",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/090.mp3"
+      },
+      {
+        "surah": 91,
+        "file": "husary-warsh-murattal-091.mp3",
+        "bytes": 1034205,
+        "sha256": "ec9f416efc6ed911694d23b6e25a564066a78fce8ca9c1fb6e372864ca5e9654",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/091.mp3"
+      },
+      {
+        "surah": 92,
+        "file": "husary-warsh-murattal-092.mp3",
+        "bytes": 1321341,
+        "sha256": "21c3bf07aa07fb31cfc7dfb38003ed05bfe899dc4ecff81c64d2bb1a7b58b94f",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/092.mp3"
+      },
+      {
+        "surah": 93,
+        "file": "husary-warsh-murattal-093.mp3",
+        "bytes": 759186,
+        "sha256": "d44293fe3cc992dfb9f640c61b0761fba448171439b8dfbca03881e585bbfccb",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/093.mp3"
+      },
+      {
+        "surah": 94,
+        "file": "husary-warsh-murattal-094.mp3",
+        "bytes": 458675,
+        "sha256": "4ed86e51271169e8c57acde6271c0c3986fcc318795e5ea8d0469b3b6033a2c7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/094.mp3"
+      },
+      {
+        "surah": 95,
+        "file": "husary-warsh-murattal-095.mp3",
+        "bytes": 706104,
+        "sha256": "b3d4ed761834f5d5f333bbdb9147c89f6634e23168e2ae717338fc15baab82b2",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/095.mp3"
+      },
+      {
+        "surah": 96,
+        "file": "husary-warsh-murattal-096.mp3",
+        "bytes": 1208493,
+        "sha256": "6b2044423583465c4b2c8e8f116faab31198cdff9499e0a87efd799dbe4f3d20",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/096.mp3"
+      },
+      {
+        "surah": 97,
+        "file": "husary-warsh-murattal-097.mp3",
+        "bytes": 493364,
+        "sha256": "dd148765264c3849a999791579aecb51c0ee299d9d6f009a330462960983fd57",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/097.mp3"
+      },
+      {
+        "surah": 98,
+        "file": "husary-warsh-murattal-098.mp3",
+        "bytes": 1433358,
+        "sha256": "0cb58db1bdfca17001e97da7b3299ade2baa86085b5fb11865d891a1b2dd38e3",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/098.mp3"
+      },
+      {
+        "surah": 99,
+        "file": "husary-warsh-murattal-099.mp3",
+        "bytes": 651357,
+        "sha256": "d22cb09af2154418570d9eee94febb99b9c1ba5f84fd98e0d2921b7bdd78e8c4",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/099.mp3"
+      },
+      {
+        "surah": 100,
+        "file": "husary-warsh-murattal-100.mp3",
+        "bytes": 708198,
+        "sha256": "071df6bb54280881f2dd0c341b1997a5e79bc3a32dc0f8c51d92e1d6e2ef8f40",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/100.mp3"
+      },
+      {
+        "surah": 101,
+        "file": "husary-warsh-murattal-101.mp3",
+        "bytes": 720319,
+        "sha256": "39fde65dd623273812221bfd81137dcf1d7084ff6b7caaa892fecd0cfb338acd",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/101.mp3"
+      },
+      {
+        "surah": 102,
+        "file": "husary-warsh-murattal-102.mp3",
+        "bytes": 631713,
+        "sha256": "17d07af4f9bdad3bb0296ba942e77c0f3a378c445a445e22e09d49dd7db39dec",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/102.mp3"
+      },
+      {
+        "surah": 103,
+        "file": "husary-warsh-murattal-103.mp3",
+        "bytes": 311134,
+        "sha256": "b01c238dbe944c929b716188ddeb7533ffbd3b19da9bba4ab03245649caeb789",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/103.mp3"
+      },
+      {
+        "surah": 104,
+        "file": "husary-warsh-murattal-104.mp3",
+        "bytes": 641325,
+        "sha256": "8774f001b8c3706fedf7def2dba2dd600838859b19fba8b607ce6716ad735ada",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/104.mp3"
+      },
+      {
+        "surah": 105,
+        "file": "husary-warsh-murattal-105.mp3",
+        "bytes": 461598,
+        "sha256": "1c4961788a3cf4eebcb040e47288433fa80fa4afaeebce21411c5716de01cafe",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/105.mp3"
+      },
+      {
+        "surah": 106,
+        "file": "husary-warsh-murattal-106.mp3",
+        "bytes": 454494,
+        "sha256": "27bad4743e812bfb8e474997f23653f9403b8ac459e33d7e892f4dc253d43dc4",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/106.mp3"
+      },
+      {
+        "surah": 107,
+        "file": "husary-warsh-murattal-107.mp3",
+        "bytes": 594093,
+        "sha256": "838e86154792560bb04d9b20f2a3a128159e1dfb912c17cc15ea393b68907780",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/107.mp3"
+      },
+      {
+        "surah": 108,
+        "file": "husary-warsh-murattal-108.mp3",
+        "bytes": 237576,
+        "sha256": "83d05909c306c6ded4e631cb557690188cb6a4a0ec99ed971b39b8458dbdc349",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/108.mp3"
+      },
+      {
+        "surah": 109,
+        "file": "husary-warsh-murattal-109.mp3",
+        "bytes": 553971,
+        "sha256": "34a4d578b00a18cd2485f1d97e135eb6bef4cbc694ac286b54636f449ade8ba4",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/109.mp3"
+      },
+      {
+        "surah": 110,
+        "file": "husary-warsh-murattal-110.mp3",
+        "bytes": 393054,
+        "sha256": "6593f2b44b5943779d578eb4f1c960cec4f34116c2884b5c8c52e2a878e3e2c7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/110.mp3"
+      },
+      {
+        "surah": 111,
+        "file": "husary-warsh-murattal-111.mp3",
+        "bytes": 444464,
+        "sha256": "1a5ac4e2116ed4dcc7af18272ffd33754346e63c347cba8db4a616d07fb341f7",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/111.mp3"
+      },
+      {
+        "surah": 112,
+        "file": "husary-warsh-murattal-112.mp3",
+        "bytes": 243008,
+        "sha256": "54d14cd7120f423dc83fe9e1b3d382065e636be36a85789aab9ce19bb68e6bae",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/112.mp3"
+      },
+      {
+        "surah": 113,
+        "file": "husary-warsh-murattal-113.mp3",
+        "bytes": 337048,
+        "sha256": "2d83bcb01a662aa3acd802050f075d2b0afc505459adeeab3c0b52ded303f77b",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/113.mp3"
+      },
+      {
+        "surah": 114,
+        "file": "husary-warsh-murattal-114.mp3",
+        "bytes": 438192,
+        "sha256": "e4ab4d30e8cf3097861caae6d796267a4aed48db446a54b12f519d1b6c0d98c4",
+        "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r3/114.mp3"
+      }
+    ],
+    "yassin-warsh-murattal": [
+      {
+        "surah": 1,
+        "file": "yassin-warsh-murattal-001.mp3",
+        "bytes": 562302,
+        "sha256": "81dcff7fe1480da67d624b521c736dd40ee7a3109a59ed7342da1aee84f6551c",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/001.mp3"
+      },
+      {
+        "surah": 2,
+        "file": "yassin-warsh-murattal-002.mp3",
+        "bytes": 93245169,
+        "sha256": "9365fbb71ea2011d21c5513bc8f3cf188915a1a50ac0b8898ca677b484a21337",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/002.mp3"
+      },
+      {
+        "surah": 3,
+        "file": "yassin-warsh-murattal-003.mp3",
+        "bytes": 53386067,
+        "sha256": "f8dd85c36c078e9ed54e27fa7ef15359dc462cb78d7256adbe5fd749277b233c",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/003.mp3"
+      },
+      {
+        "surah": 4,
+        "file": "yassin-warsh-murattal-004.mp3",
+        "bytes": 58645316,
+        "sha256": "e84d745484c3130e3ebb5f784b6b1123d8287a204fc14ebdb62569b01525dd8a",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/004.mp3"
+      },
+      {
+        "surah": 5,
+        "file": "yassin-warsh-murattal-005.mp3",
+        "bytes": 44957404,
+        "sha256": "347d8d96004b5238ae9ee198330efa37816fef5d98713449b3a6337424b57c71",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/005.mp3"
+      },
+      {
+        "surah": 6,
+        "file": "yassin-warsh-murattal-006.mp3",
+        "bytes": 48510264,
+        "sha256": "c75101339929c41fb4f7e113a355bb196b7581172a823ea4b4ddc4d01cd7dec5",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/006.mp3"
+      },
+      {
+        "surah": 7,
+        "file": "yassin-warsh-murattal-007.mp3",
+        "bytes": 68911984,
+        "sha256": "c15551c7a14c6e8a29c4fedfe7adec66cf2914d1063010afbf1defe68889dda8",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/007.mp3"
+      },
+      {
+        "surah": 8,
+        "file": "yassin-warsh-murattal-008.mp3",
+        "bytes": 19537542,
+        "sha256": "95b6ba0cc88479a7c2cc12e5f8f25d387611d675949db9030aaa7251632f91ea",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/008.mp3"
+      },
+      {
+        "surah": 9,
+        "file": "yassin-warsh-murattal-009.mp3",
+        "bytes": 39649739,
+        "sha256": "9c451957a4ea716e3d2ec63ebcc1fc146c5b8883d02133e89ff1639802a95b5e",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/009.mp3"
+      },
+      {
+        "surah": 10,
+        "file": "yassin-warsh-murattal-010.mp3",
+        "bytes": 28264527,
+        "sha256": "65095a4c4d07d28cf029a2460c8c245a7a0d67c1e453a2f9c572bad4754b5f69",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/010.mp3"
+      },
+      {
+        "surah": 11,
+        "file": "yassin-warsh-murattal-011.mp3",
+        "bytes": 29317783,
+        "sha256": "28494afc411648bdc0751f12ae15562dbde76f2effd18a852e093371da971877",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/011.mp3"
+      },
+      {
+        "surah": 12,
+        "file": "yassin-warsh-murattal-012.mp3",
+        "bytes": 28115629,
+        "sha256": "d3dc6948f562cfa5086ae9ae5a7af62bcbc2873e809aab486ceb23118cda5adc",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/012.mp3"
+      },
+      {
+        "surah": 13,
+        "file": "yassin-warsh-murattal-013.mp3",
+        "bytes": 12594194,
+        "sha256": "003dec450a1b353c45a0ffddd75bae74efe6bba68b97faf21c99341c88249156",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/013.mp3"
+      },
+      {
+        "surah": 14,
+        "file": "yassin-warsh-murattal-014.mp3",
+        "bytes": 12738077,
+        "sha256": "f7ce272521c81a6e0d6fba9953d73af1398b7773aafbf73022ada0554d6dfd96",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/014.mp3"
+      },
+      {
+        "surah": 15,
+        "file": "yassin-warsh-murattal-015.mp3",
+        "bytes": 10378279,
+        "sha256": "9850ae4a0d14857a0f48f3ff811743e72cc236cb3139d136521771fc9b5218f7",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/015.mp3"
+      },
+      {
+        "surah": 16,
+        "file": "yassin-warsh-murattal-016.mp3",
+        "bytes": 27473332,
+        "sha256": "6ab48018c1d498fb40b267736bf14eb05e099d884d360f09bd5dfcfc805cf1b9",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/016.mp3"
+      },
+      {
+        "surah": 17,
+        "file": "yassin-warsh-murattal-017.mp3",
+        "bytes": 23661544,
+        "sha256": "3389242672c2343ca2219a5fbe6ccf7ada84f1040ee8595a25e8a7d3a4f017a2",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/017.mp3"
+      },
+      {
+        "surah": 18,
+        "file": "yassin-warsh-murattal-018.mp3",
+        "bytes": 25311020,
+        "sha256": "b1262904f1335572f9d83eb4a06cf662c0ecdfd6dd67f09b6a19be2d288744f7",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/018.mp3"
+      },
+      {
+        "surah": 19,
+        "file": "yassin-warsh-murattal-019.mp3",
+        "bytes": 14490997,
+        "sha256": "f02fce41efa747aed98f61a80d1cd7e178a5563611965d4910a3abee5fcd4ea9",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/019.mp3"
+      },
+      {
+        "surah": 20,
+        "file": "yassin-warsh-murattal-020.mp3",
+        "bytes": 19694375,
+        "sha256": "28d1d0bcae52945e9d2d009945ba14a69234bb0339ea45dff02c3d56b8632b1b",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/020.mp3"
+      },
+      {
+        "surah": 21,
+        "file": "yassin-warsh-murattal-021.mp3",
+        "bytes": 19572653,
+        "sha256": "4e48b2b81f802ce132ca6a5ef037a1f6c2c4e7348236e40d172aad83e7f6a2b7",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/021.mp3"
+      },
+      {
+        "surah": 22,
+        "file": "yassin-warsh-murattal-022.mp3",
+        "bytes": 19342250,
+        "sha256": "bb660c4c3621854331a73494dbc7d6aced6ffb10fdb898eeb5014af0def83da7",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/022.mp3"
+      },
+      {
+        "surah": 23,
+        "file": "yassin-warsh-murattal-023.mp3",
+        "bytes": 16653313,
+        "sha256": "1729f0859fa958c5fe107bb5eeff04b4167c8ee411a2320fac7baf1456233dc2",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/023.mp3"
+      },
+      {
+        "surah": 24,
+        "file": "yassin-warsh-murattal-024.mp3",
+        "bytes": 21869439,
+        "sha256": "9d18ca7d23fa705eca88d309658accae74c066b448dfdcc70252ae2daaed59f1",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/024.mp3"
+      },
+      {
+        "surah": 25,
+        "file": "yassin-warsh-murattal-025.mp3",
+        "bytes": 13953521,
+        "sha256": "5251fa73256daebb9adf62f2c03c69dd29c238eecdca060f633b0019cf442ced",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/025.mp3"
+      },
+      {
+        "surah": 26,
+        "file": "yassin-warsh-murattal-026.mp3",
+        "bytes": 41591773,
+        "sha256": "940d0b4941c32142942b42786e01590f6a15d5c17c41a27026a07b840717c025",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/026.mp3"
+      },
+      {
+        "surah": 27,
+        "file": "yassin-warsh-murattal-027.mp3",
+        "bytes": 18631928,
+        "sha256": "01653cbc2719ca6013276baece488cba0d1b7d3243f167d56f92536c7d29f6df",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/027.mp3"
+      },
+      {
+        "surah": 28,
+        "file": "yassin-warsh-murattal-028.mp3",
+        "bytes": 33252141,
+        "sha256": "21d3ec88b3acac00eaa5573104104ae9090ae742e976b99d38bd4b68ad57a6f4",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/028.mp3"
+      },
+      {
+        "surah": 29,
+        "file": "yassin-warsh-murattal-029.mp3",
+        "bytes": 15806946,
+        "sha256": "a5152527fcbc02e579a7899a6b8d5982a87e99014344557021b34abac8444074",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/029.mp3"
+      },
+      {
+        "surah": 30,
+        "file": "yassin-warsh-murattal-030.mp3",
+        "bytes": 13158440,
+        "sha256": "d241d8698dc930cdc3642d58fbab7f1aa5569c936de345d4a328716d3028ae01",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/030.mp3"
+      },
+      {
+        "surah": 31,
+        "file": "yassin-warsh-murattal-031.mp3",
+        "bytes": 7842624,
+        "sha256": "031cb8320c78c0872b6fc0430ccc235ab4a13409f41f590791616355845a2036",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/031.mp3"
+      },
+      {
+        "surah": 32,
+        "file": "yassin-warsh-murattal-032.mp3",
+        "bytes": 5724202,
+        "sha256": "9d4c988ebe8ba5b789ad8aaed1108eea4988fdf79b26c43acc86debf7facdb48",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/032.mp3"
+      },
+      {
+        "surah": 33,
+        "file": "yassin-warsh-murattal-033.mp3",
+        "bytes": 21894306,
+        "sha256": "50dfa56221ce8726690c3f01a737edaf73273b3f329783a5ae0c935d1ec6cb03",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/033.mp3"
+      },
+      {
+        "surah": 34,
+        "file": "yassin-warsh-murattal-034.mp3",
+        "bytes": 13315485,
+        "sha256": "f61ff80adafabac65271963d27ae8aef8de7ccc50478a308b310a12e184fcfd3",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/034.mp3"
+      },
+      {
+        "surah": 35,
+        "file": "yassin-warsh-murattal-035.mp3",
+        "bytes": 11630274,
+        "sha256": "69adc1cb3c1b6ec1449b0a2d4d66b42e5d81f356c681e7baa93b1c386933598f",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/035.mp3"
+      },
+      {
+        "surah": 36,
+        "file": "yassin-warsh-murattal-036.mp3",
+        "bytes": 11771337,
+        "sha256": "de4f6146ca7039a87fd49fdbc3af39927443a5ba1b7f83f3459794d5af09c098",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/036.mp3"
+      },
+      {
+        "surah": 37,
+        "file": "yassin-warsh-murattal-037.mp3",
+        "bytes": 14483476,
+        "sha256": "2af32472783fd449429fb5871bb521fcf519723ed04afceb1a65cdd5e9b65f52",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/037.mp3"
+      },
+      {
+        "surah": 38,
+        "file": "yassin-warsh-murattal-038.mp3",
+        "bytes": 11275738,
+        "sha256": "587c73df41a59bd49718d8c1335328baddb8a76d25421cb157fcfba4afb6b424",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/038.mp3"
+      },
+      {
+        "surah": 39,
+        "file": "yassin-warsh-murattal-039.mp3",
+        "bytes": 17081823,
+        "sha256": "65a7cf22772ee7cf7b7dc5815674ccb9c2aef211568787d27fcf89ee67601c7c",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/039.mp3"
+      },
+      {
+        "surah": 40,
+        "file": "yassin-warsh-murattal-040.mp3",
+        "bytes": 18431307,
+        "sha256": "189d228a70525e1367ffd358bca9809b47e85782c84bad51f24c19447d3d8fa5",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/040.mp3"
+      },
+      {
+        "surah": 41,
+        "file": "yassin-warsh-murattal-041.mp3",
+        "bytes": 14285676,
+        "sha256": "e0bd1cb5fe1ca03b690d5ecf89057d1910b6da11c6ca82d78d470f5c1ca77088",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/041.mp3"
+      },
+      {
+        "surah": 42,
+        "file": "yassin-warsh-murattal-042.mp3",
+        "bytes": 13449968,
+        "sha256": "641d60e47853b8521843cf77368fc09acb0a73ea3f6a83922247ae537d5816a3",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/042.mp3"
+      },
+      {
+        "surah": 43,
+        "file": "yassin-warsh-murattal-043.mp3",
+        "bytes": 14375330,
+        "sha256": "914aef12ce6ad24ec2d4d3e5d5545f5196b20138a10d19268e8ed36d7bce640b",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/043.mp3"
+      },
+      {
+        "surah": 44,
+        "file": "yassin-warsh-murattal-044.mp3",
+        "bytes": 5975604,
+        "sha256": "faa943afc62cc6b73df8719220d49f5c7d94bc39a4b9c21376a9d254f98158e2",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/044.mp3"
+      },
+      {
+        "surah": 45,
+        "file": "yassin-warsh-murattal-045.mp3",
+        "bytes": 8021933,
+        "sha256": "59c7b72663c082c8fa263d753431f7671630c946513a24dc38e09dc33425ad1f",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/045.mp3"
+      },
+      {
+        "surah": 46,
+        "file": "yassin-warsh-murattal-046.mp3",
+        "bytes": 10858829,
+        "sha256": "f29a4db7c0d71a44e98da75ddea4b7f1cc29d7760b2186229938c1e4bdfbff3e",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/046.mp3"
+      },
+      {
+        "surah": 47,
+        "file": "yassin-warsh-murattal-047.mp3",
+        "bytes": 9144778,
+        "sha256": "0463c8d7ccfb5bbd4524f7f7c7adce684ba3e9c7231c9a6fa4808b4969e8b303",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/047.mp3"
+      },
+      {
+        "surah": 48,
+        "file": "yassin-warsh-murattal-048.mp3",
+        "bytes": 8636643,
+        "sha256": "63e92ca4205d9d739407191e5345339d33660022b9e38768ce9e44e4ccc704bc",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/048.mp3"
+      },
+      {
+        "surah": 49,
+        "file": "yassin-warsh-murattal-049.mp3",
+        "bytes": 5899118,
+        "sha256": "c41bfcce43539b00df07e196ad05dca3a2c1bfa2dd317ad1b3d70ceb8e596a23",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/049.mp3"
+      },
+      {
+        "surah": 50,
+        "file": "yassin-warsh-murattal-050.mp3",
+        "bytes": 5787203,
+        "sha256": "6bd6f1a48394ab825b6efd41fb30bb7b48460f2243292f8a431f33bc00e9b748",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/050.mp3"
+      },
+      {
+        "surah": 51,
+        "file": "yassin-warsh-murattal-051.mp3",
+        "bytes": 5763699,
+        "sha256": "5721bb24136f06bff2dbcb7a875332ea0b1ace2a162ba755e22e3d92b9966be4",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/051.mp3"
+      },
+      {
+        "surah": 52,
+        "file": "yassin-warsh-murattal-052.mp3",
+        "bytes": 5164655,
+        "sha256": "7a177f34063d76cda35221d4ca57e73343e91cf8e42562c189731d8620a75250",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/052.mp3"
+      },
+      {
+        "surah": 53,
+        "file": "yassin-warsh-murattal-053.mp3",
+        "bytes": 5711347,
+        "sha256": "0f39b36ea16ad67864c6168bcfc966bbaaae5e74c1a370e2c49de67620fb129b",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/053.mp3"
+      },
+      {
+        "surah": 54,
+        "file": "yassin-warsh-murattal-054.mp3",
+        "bytes": 6045506,
+        "sha256": "1e42e97edddcecb48906a764c10adb58a1febff0854dc810ee6ae00bb3ef7a74",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/054.mp3"
+      },
+      {
+        "surah": 55,
+        "file": "yassin-warsh-murattal-055.mp3",
+        "bytes": 7257693,
+        "sha256": "704f01a0f9085d02cd5a905485649331afa1a21274dda87aed93081f6b5bf047",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/055.mp3"
+      },
+      {
+        "surah": 56,
+        "file": "yassin-warsh-murattal-056.mp3",
+        "bytes": 7374305,
+        "sha256": "df2767811b76a76492d217b15c97c60853907a2f5efcf38d62aa604e8fd0b8cc",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/056.mp3"
+      },
+      {
+        "surah": 57,
+        "file": "yassin-warsh-murattal-057.mp3",
+        "bytes": 9388657,
+        "sha256": "00b8a519128e7e7b55137a57bff36170c0972c112fcbee136bfd4ef4dcc82c6d",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/057.mp3"
+      },
+      {
+        "surah": 58,
+        "file": "yassin-warsh-murattal-058.mp3",
+        "bytes": 8303744,
+        "sha256": "af63a25ea8e1d9ed43ae5a308a4bbb3112ecc0a03f2fb50a6eda134ac85911c9",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/058.mp3"
+      },
+      {
+        "surah": 59,
+        "file": "yassin-warsh-murattal-059.mp3",
+        "bytes": 7497497,
+        "sha256": "76401a84daacc5ed61430e8579fed7a7d60f100258d1913ef53bbf49f3311058",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/059.mp3"
+      },
+      {
+        "surah": 60,
+        "file": "yassin-warsh-murattal-060.mp3",
+        "bytes": 7096574,
+        "sha256": "afc6c77c722d6a56eed82f05048f53fbcf89df3748306464baf6a595d88fbee4",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/060.mp3"
+      },
+      {
+        "surah": 61,
+        "file": "yassin-warsh-murattal-061.mp3",
+        "bytes": 3752790,
+        "sha256": "7c969b51cd51b99299d04ed9ebd7fcab0eaaa61c63e8540444a6269fa4e6fb58",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/061.mp3"
+      },
+      {
+        "surah": 62,
+        "file": "yassin-warsh-murattal-062.mp3",
+        "bytes": 3017394,
+        "sha256": "34e2e6e974a35f862ac81a110d04d81d9edd5ecf77812e865da63d4e550dea1b",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/062.mp3"
+      },
+      {
+        "surah": 63,
+        "file": "yassin-warsh-murattal-063.mp3",
+        "bytes": 3066611,
+        "sha256": "e39fce081db683a82e69288644b893f03cd9771eddf27e4898d1c86dc691abe2",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/063.mp3"
+      },
+      {
+        "surah": 64,
+        "file": "yassin-warsh-murattal-064.mp3",
+        "bytes": 3715178,
+        "sha256": "3f3ef753c76a5983e750509553aae2084c5d3699bf0a58c5bcd70ce066d909b6",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/064.mp3"
+      },
+      {
+        "surah": 65,
+        "file": "yassin-warsh-murattal-065.mp3",
+        "bytes": 4640850,
+        "sha256": "9357c3142b6ba6e002b80187b702732b08fe6e974bb3e687e01d8da2dfae708d",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/065.mp3"
+      },
+      {
+        "surah": 66,
+        "file": "yassin-warsh-murattal-066.mp3",
+        "bytes": 4512429,
+        "sha256": "b38dd81a16958d5947b98becfeb294ecb95ff60fdbf2c344a41255afbfa85d5e",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/066.mp3"
+      },
+      {
+        "surah": 67,
+        "file": "yassin-warsh-murattal-067.mp3",
+        "bytes": 5141246,
+        "sha256": "f3badab118dacaec073118435bc5c4d08f40b87d308f7561e5bed6d00fa32217",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/067.mp3"
+      },
+      {
+        "surah": 68,
+        "file": "yassin-warsh-murattal-068.mp3",
+        "bytes": 5006042,
+        "sha256": "09480754835ab698397abbc10bc03f34e3e736a964f626be6d48ebf316bf59d1",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/068.mp3"
+      },
+      {
+        "surah": 69,
+        "file": "yassin-warsh-murattal-069.mp3",
+        "bytes": 4326128,
+        "sha256": "8441d53e4c57c1098f4aabb643e3b8fd11da792694b220f354e946f548421a21",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/069.mp3"
+      },
+      {
+        "surah": 70,
+        "file": "yassin-warsh-murattal-070.mp3",
+        "bytes": 3593551,
+        "sha256": "c4c7d31b094c16e06b645f2c294339b731f8fcef4984b2e6e27f58ce790745e1",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/070.mp3"
+      },
+      {
+        "surah": 71,
+        "file": "yassin-warsh-murattal-071.mp3",
+        "bytes": 3617055,
+        "sha256": "3bee88117dfac32970a4c14ae438f9923742b6329bdf9254201bd37f2e760c8e",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/071.mp3"
+      },
+      {
+        "surah": 72,
+        "file": "yassin-warsh-murattal-072.mp3",
+        "bytes": 4200738,
+        "sha256": "35b807a9c0920b87319d8cb7b9c6e290418e58b613f4d3489817e4d63c6eea30",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/072.mp3"
+      },
+      {
+        "surah": 73,
+        "file": "yassin-warsh-murattal-073.mp3",
+        "bytes": 3112691,
+        "sha256": "b5a730efb0e807d15a380eaafdbb35393b02367649dd05a225134b5eda2655f0",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/073.mp3"
+      },
+      {
+        "surah": 74,
+        "file": "yassin-warsh-murattal-074.mp3",
+        "bytes": 4260931,
+        "sha256": "b073176a696818e31eeb36caeafe02718b83742315cf331a4f9db7b55f037f6c",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/074.mp3"
+      },
+      {
+        "surah": 75,
+        "file": "yassin-warsh-murattal-075.mp3",
+        "bytes": 2417727,
+        "sha256": "916b21cc4681689d1642f63839ba186d0096ddf743eed2d4296e9f0347256d2b",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/075.mp3"
+      },
+      {
+        "surah": 76,
+        "file": "yassin-warsh-murattal-076.mp3",
+        "bytes": 4057797,
+        "sha256": "bb20aa63c154eeecd97a7700c777dadfd5b966ef105af86cc322a4d16a312943",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/076.mp3"
+      },
+      {
+        "surah": 77,
+        "file": "yassin-warsh-murattal-077.mp3",
+        "bytes": 3090120,
+        "sha256": "97f33ce016d21d1e1d3e422829dffbc27f0b4d7ccfd937d6ff748360387a17ef",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/077.mp3"
+      },
+      {
+        "surah": 78,
+        "file": "yassin-warsh-murattal-078.mp3",
+        "bytes": 3030558,
+        "sha256": "2607d9e6f6f86e49b84bfbfcf7f4b235b72c027030792a2cc506b444ad3c35bf",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/078.mp3"
+      },
+      {
+        "surah": 79,
+        "file": "yassin-warsh-murattal-079.mp3",
+        "bytes": 2778892,
+        "sha256": "fdf953358e3148e168e8258ee1d0fb64fe556d5907098777e4c9fb2380f60ef0",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/079.mp3"
+      },
+      {
+        "surah": 80,
+        "file": "yassin-warsh-murattal-080.mp3",
+        "bytes": 2326817,
+        "sha256": "c965184742c763c7f086b0eb8afd1e602d571dc97ee35ccee141a6c850aade22",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/080.mp3"
+      },
+      {
+        "surah": 81,
+        "file": "yassin-warsh-murattal-081.mp3",
+        "bytes": 1597377,
+        "sha256": "331ac08552609e8d0d9cf4faee2ab403482f4a5ea6e179981c5d5b628f3d31a2",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/081.mp3"
+      },
+      {
+        "surah": 82,
+        "file": "yassin-warsh-murattal-082.mp3",
+        "bytes": 1298641,
+        "sha256": "febda3b7bd0824b08cfabdd6c0819dcfe29aa2f0bd9387db47a22bbe27412c32",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/082.mp3"
+      },
+      {
+        "surah": 83,
+        "file": "yassin-warsh-murattal-083.mp3",
+        "bytes": 2826808,
+        "sha256": "2a0f4f955b27cdc02acaddd10e14c5a45ef2017ac64f4e3b2b6d18753b65a066",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/083.mp3"
+      },
+      {
+        "surah": 84,
+        "file": "yassin-warsh-murattal-084.mp3",
+        "bytes": 1562270,
+        "sha256": "0c744258fbabc7c25eab0ffcc1eb529ad388fd5dc6cdc8d4ec95bd03d1497882",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/084.mp3"
+      },
+      {
+        "surah": 85,
+        "file": "yassin-warsh-murattal-085.mp3",
+        "bytes": 1546280,
+        "sha256": "c15c27d8c2864c62993a2eb3d0c940b8e979afcd789415bb8a088db3c8e0bbab",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/085.mp3"
+      },
+      {
+        "surah": 86,
+        "file": "yassin-warsh-murattal-086.mp3",
+        "bytes": 1066045,
+        "sha256": "586080e6753301d018454d948d5fc20f2546dee1c34f82c86c666d6060dc7c90",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/086.mp3"
+      },
+      {
+        "surah": 87,
+        "file": "yassin-warsh-murattal-087.mp3",
+        "bytes": 1052878,
+        "sha256": "05ac8d2d29bda6057844366f3c699673bd8bd66c3ab698261f67aeb074a5d659",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/087.mp3"
+      },
+      {
+        "surah": 88,
+        "file": "yassin-warsh-murattal-088.mp3",
+        "bytes": 1399267,
+        "sha256": "2a51ab65c26ca5ead255f6e987aed4ced19a21cb1eefefe17f97c1692f71ee24",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/088.mp3"
+      },
+      {
+        "surah": 89,
+        "file": "yassin-warsh-murattal-089.mp3",
+        "bytes": 2113345,
+        "sha256": "c7a7999d858b191ff796deb37fd7415b1598f3d9cf11a89cee9154c456256d0d",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/089.mp3"
+      },
+      {
+        "surah": 90,
+        "file": "yassin-warsh-murattal-090.mp3",
+        "bytes": 1309924,
+        "sha256": "39474818cf3314abc78b52f46f6da6fa6e25d255b7bd7b7ee43e2a24c1565493",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/090.mp3"
+      },
+      {
+        "surah": 91,
+        "file": "yassin-warsh-murattal-091.mp3",
+        "bytes": 873889,
+        "sha256": "6d86ef85da7eecc72ee48a4b2ff2e70d253a9c4403b386036e89109d572ddc8f",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/091.mp3"
+      },
+      {
+        "surah": 92,
+        "file": "yassin-warsh-murattal-092.mp3",
+        "bytes": 1229048,
+        "sha256": "cb904685cbef5c6563ae9081befafc8c37cb803128d1f8b5584668522a27a23e",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/092.mp3"
+      },
+      {
+        "surah": 93,
+        "file": "yassin-warsh-murattal-093.mp3",
+        "bytes": 730318,
+        "sha256": "d875780be2c8e442cc1bf940d18e0dfafad243e9d3b6114d4c10de9425dd0137",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/093.mp3"
+      },
+      {
+        "surah": 94,
+        "file": "yassin-warsh-murattal-094.mp3",
+        "bytes": 408701,
+        "sha256": "d57ed24c27ce718207d6c9b17222897aaf7bab590cadc021d20ecc8751060101",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/094.mp3"
+      },
+      {
+        "surah": 95,
+        "file": "yassin-warsh-murattal-095.mp3",
+        "bytes": 597720,
+        "sha256": "a34fe4eb637a0666c6ec173dfb9124de85521db4181a962904759cda29f82f5f",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/095.mp3"
+      },
+      {
+        "surah": 96,
+        "file": "yassin-warsh-murattal-096.mp3",
+        "bytes": 1136576,
+        "sha256": "676598d3ff3d8619f65ed357069f45f908e7cbd32d5cc732c19cfb0a17614a0a",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/096.mp3"
+      },
+      {
+        "surah": 97,
+        "file": "yassin-warsh-murattal-097.mp3",
+        "bytes": 519040,
+        "sha256": "fdc13c80c9613a653785e27e39da1b4738ba385164fa5e2c47ec67ac7d6a76bc",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/097.mp3"
+      },
+      {
+        "surah": 98,
+        "file": "yassin-warsh-murattal-098.mp3",
+        "bytes": 1637816,
+        "sha256": "b3b21bc37963825da0c8207a326d3707ee279f5ae3d114fb6f447c60141098f6",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/098.mp3"
+      },
+      {
+        "surah": 99,
+        "file": "yassin-warsh-murattal-099.mp3",
+        "bytes": 561676,
+        "sha256": "f46f90bae96cbe9358c92d6abac69e7364887c0165d9d8551cfccec736c55e1c",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/099.mp3"
+      },
+      {
+        "surah": 100,
+        "file": "yassin-warsh-murattal-100.mp3",
+        "bytes": 638788,
+        "sha256": "3705f83483f0c64bed4698faf9e2ef4c787bc9a7b543a765c587e24abff5d1c9",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/100.mp3"
+      },
+      {
+        "surah": 101,
+        "file": "yassin-warsh-murattal-101.mp3",
+        "bytes": 641923,
+        "sha256": "b6f37cbdb2978b7769b42fb0cad272c21c278c629e18b22e686fda4a990a4256",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/101.mp3"
+      },
+      {
+        "surah": 102,
+        "file": "yassin-warsh-murattal-102.mp3",
+        "bytes": 467948,
+        "sha256": "d7e17f7956b801340f8ac794f7ad85ee321ae2e1b039a1d0691961e862346905",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/102.mp3"
+      },
+      {
+        "surah": 103,
+        "file": "yassin-warsh-murattal-103.mp3",
+        "bytes": 239739,
+        "sha256": "909c459f03dec51210b8a5adf9bea036b069bcc5ec95f6b6e7645bef39963b27",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/103.mp3"
+      },
+      {
+        "surah": 104,
+        "file": "yassin-warsh-murattal-104.mp3",
+        "bytes": 592081,
+        "sha256": "47c30be6ca6acbd5c0e78ce8ab1fcf9a7db4fd8e130d65031f74b8b5e8d7031e",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/104.mp3"
+      },
+      {
+        "surah": 105,
+        "file": "yassin-warsh-murattal-105.mp3",
+        "bytes": 373589,
+        "sha256": "2405c621c92e31d95e9931d0c5a94171d8784d0609483ae08a31df29aff904ac",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/105.mp3"
+      },
+      {
+        "surah": 106,
+        "file": "yassin-warsh-murattal-106.mp3",
+        "bytes": 432522,
+        "sha256": "14c808b6d72d3c6f72f3db9169aec2ff5eb98fc476407be810ae39050b0739b3",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/106.mp3"
+      },
+      {
+        "surah": 107,
+        "file": "yassin-warsh-murattal-107.mp3",
+        "bytes": 471080,
+        "sha256": "e1d187e82f97a3eeba51bcf28f3d41be29ea9f0dbc21147a035574c148026f97",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/107.mp3"
+      },
+      {
+        "surah": 108,
+        "file": "yassin-warsh-murattal-108.mp3",
+        "bytes": 234726,
+        "sha256": "d4a74dd5d6355ce5e072cb0ede4f5310c05bb4aff0f8ab1054c16b25427f6761",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/108.mp3"
+      },
+      {
+        "surah": 109,
+        "file": "yassin-warsh-murattal-109.mp3",
+        "bytes": 633873,
+        "sha256": "6c8f0d3d61a1eae733ca05d4c7667289f48d5fa4a6c327e58b0a3fb107088081",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/109.mp3"
+      },
+      {
+        "surah": 110,
+        "file": "yassin-warsh-murattal-110.mp3",
+        "bytes": 321868,
+        "sha256": "dd35c77f69d50057bdab195fe60dd90d1b7f5438c114e6cabedea9e994af90f6",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/110.mp3"
+      },
+      {
+        "surah": 111,
+        "file": "yassin-warsh-murattal-111.mp3",
+        "bytes": 416223,
+        "sha256": "799640e27c48cab5e796cfca8ff1033d1de63d7d62d09235c502a68ac2c07ebd",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/111.mp3"
+      },
+      {
+        "surah": 112,
+        "file": "yassin-warsh-murattal-112.mp3",
+        "bytes": 192720,
+        "sha256": "51bcdb968de143003f9af0bd2e1b4755ae43c34c6cfa2c1c0604de11538be8ae",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/112.mp3"
+      },
+      {
+        "surah": 113,
+        "file": "yassin-warsh-murattal-113.mp3",
+        "bytes": 306822,
+        "sha256": "dbc7202c74f498e44773db549837c1665142f25f4aba3f8365b608cad946bfef",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/113.mp3"
+      },
+      {
+        "surah": 114,
+        "file": "yassin-warsh-murattal-114.mp3",
+        "bytes": 362931,
+        "sha256": "ae3ad0213802940d0874ce0d8155c0ba78cdd5e585f6f6a05366bce8691357d9",
+        "source": "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/114.mp3"
+      }
+    ],
+    "kouchi-warsh-murattal": [
+      {
+        "surah": 1,
+        "file": "kouchi-warsh-murattal-001.mp3",
+        "bytes": 581003,
+        "sha256": "4b6feafaa9bb0c76189c0afd45e836286cdf61de9925753d3b1424a5de2ea34f",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/001.mp3"
+      },
+      {
+        "surah": 2,
+        "file": "kouchi-warsh-murattal-002.mp3",
+        "bytes": 123616066,
+        "sha256": "d98634a3b009397c67ac88afb868ae2dd1d1b3987cedfcde11a2e84c908d68d0",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/002.mp3"
+      },
+      {
+        "surah": 3,
+        "file": "kouchi-warsh-murattal-003.mp3",
+        "bytes": 71289664,
+        "sha256": "c23182586515cd1ce574d4eb3c1fc5dc1c76f68b905f27c8f209f90545ac3fd6",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/003.mp3"
+      },
+      {
+        "surah": 4,
+        "file": "kouchi-warsh-murattal-004.mp3",
+        "bytes": 72309484,
+        "sha256": "753bece54c18dbcfb34efcf14db1b78fda96e030d115ac7af1a6546f358f4edd",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/004.mp3"
+      },
+      {
+        "surah": 5,
+        "file": "kouchi-warsh-murattal-005.mp3",
+        "bytes": 53825241,
+        "sha256": "480748fed36da20a89776dbb040e779d346b0774bf6092fdf7a668506346d2fb",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/005.mp3"
+      },
+      {
+        "surah": 6,
+        "file": "kouchi-warsh-murattal-006.mp3",
+        "bytes": 57840991,
+        "sha256": "daf760dec7468ce9e2290ff7380a9ac8fd3cba4770d6332e7dd78f0077cba4de",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/006.mp3"
+      },
+      {
+        "surah": 7,
+        "file": "kouchi-warsh-murattal-007.mp3",
+        "bytes": 65224658,
+        "sha256": "5a4fd12a5252afbae84dc416f863eccf6c5764ff26918a3e1abfde6c5d8c06a2",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/007.mp3"
+      },
+      {
+        "surah": 8,
+        "file": "kouchi-warsh-murattal-008.mp3",
+        "bytes": 24035616,
+        "sha256": "06054517adfdfc3b8ce89484506e6d9eaf1c9189abf6e252168f522acdd58945",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/008.mp3"
+      },
+      {
+        "surah": 9,
+        "file": "kouchi-warsh-murattal-009.mp3",
+        "bytes": 50696398,
+        "sha256": "cc8aab4cb37a534f6d626a173ff1828946a5e32b954c10f030779f0599eaf982",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/009.mp3"
+      },
+      {
+        "surah": 10,
+        "file": "kouchi-warsh-murattal-010.mp3",
+        "bytes": 37455029,
+        "sha256": "83a97a10f5eb99f5fd6890a204d7dbc5026cd31c72d4962c7ffda523405fa94c",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/010.mp3"
+      },
+      {
+        "surah": 11,
+        "file": "kouchi-warsh-murattal-011.mp3",
+        "bytes": 38626149,
+        "sha256": "502a954ad645c4c66766a3f873facd40801b8a8a1cd854aebf97217ff1994d9d",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/011.mp3"
+      },
+      {
+        "surah": 12,
+        "file": "kouchi-warsh-murattal-012.mp3",
+        "bytes": 35727186,
+        "sha256": "eff7a9e501f8ab8871b431559047a2f43b03b3f03acae3d8a4c4af56d7e43bdd",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/012.mp3"
+      },
+      {
+        "surah": 13,
+        "file": "kouchi-warsh-murattal-013.mp3",
+        "bytes": 17078685,
+        "sha256": "21459f9ec7d66df824da9ef71151f20acd34c1534c72353827b7e6a320449432",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/013.mp3"
+      },
+      {
+        "surah": 14,
+        "file": "kouchi-warsh-murattal-014.mp3",
+        "bytes": 16933653,
+        "sha256": "6bbe42835a8e1f07296fe1ac5b5d8cc9e629ec09e1ff0ab721f74e4114384199",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/014.mp3"
+      },
+      {
+        "surah": 15,
+        "file": "kouchi-warsh-murattal-015.mp3",
+        "bytes": 14044719,
+        "sha256": "7a65b13478c747d7f03b8628011748c32855b3f6119ea50cf4bda99c6b589db5",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/015.mp3"
+      },
+      {
+        "surah": 16,
+        "file": "kouchi-warsh-murattal-016.mp3",
+        "bytes": 36557255,
+        "sha256": "0684d5ce345ed9e7ec05ac5b6f6055349bd2765a6d14ce3f5364010f146a037d",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/016.mp3"
+      },
+      {
+        "surah": 17,
+        "file": "kouchi-warsh-murattal-017.mp3",
+        "bytes": 32668144,
+        "sha256": "0bc0a6a5e8f013cbb81e659e4572c9335886f1b6d16faf17f83c5be54d850e67",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/017.mp3"
+      },
+      {
+        "surah": 18,
+        "file": "kouchi-warsh-murattal-018.mp3",
+        "bytes": 30518580,
+        "sha256": "c37251c431949ac19f0df8202228477a6ce5f4cdb0c90b860b074cfeffde5c15",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/018.mp3"
+      },
+      {
+        "surah": 19,
+        "file": "kouchi-warsh-murattal-019.mp3",
+        "bytes": 19028881,
+        "sha256": "9e9a52367f50f3f2bd972501e2844fcbc182836441c55749a99d22226a3773b5",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/019.mp3"
+      },
+      {
+        "surah": 20,
+        "file": "kouchi-warsh-murattal-020.mp3",
+        "bytes": 26233662,
+        "sha256": "4858e49ddbe52b3ce11a14b7773e8864147b0fd2b8d732c8872f580f283bbb0e",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/020.mp3"
+      },
+      {
+        "surah": 21,
+        "file": "kouchi-warsh-murattal-021.mp3",
+        "bytes": 25617594,
+        "sha256": "8477ed69d3ad1302c5a3e11d4a8965a880b699d8be63a578f78ff1f061c2fd64",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/021.mp3"
+      },
+      {
+        "surah": 22,
+        "file": "kouchi-warsh-murattal-022.mp3",
+        "bytes": 25601290,
+        "sha256": "ecd6ebd7a706e8bb3be64aa0902250b6f3f3d18bd9a74ef1f946bcbb359404cb",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/022.mp3"
+      },
+      {
+        "surah": 23,
+        "file": "kouchi-warsh-murattal-023.mp3",
+        "bytes": 20903851,
+        "sha256": "5dd4a8f3248d273379c415de5a3a993a25c6ce5595ab55456cbe5ab2cb159c93",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/023.mp3"
+      },
+      {
+        "surah": 24,
+        "file": "kouchi-warsh-murattal-024.mp3",
+        "bytes": 27418576,
+        "sha256": "acbc30975f7e9be77e9829c3a3a68bebaa13456ec7f867d16f36cc626d0e22d0",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/024.mp3"
+      },
+      {
+        "surah": 25,
+        "file": "kouchi-warsh-murattal-025.mp3",
+        "bytes": 16883500,
+        "sha256": "f03439294cc28068013593a09fbf4f2ebf057976b4db49baafd835f513f8f813",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/025.mp3"
+      },
+      {
+        "surah": 26,
+        "file": "kouchi-warsh-murattal-026.mp3",
+        "bytes": 27214200,
+        "sha256": "cb054276695fd80793a8244cb0bba2d22cf6c8e5c6d72b909b56afbe39e60da0",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/026.mp3"
+      },
+      {
+        "surah": 27,
+        "file": "kouchi-warsh-murattal-027.mp3",
+        "bytes": 22107152,
+        "sha256": "4ef3716884af169063dc8bf55c902b11be522d7f423d3d0f632370770ae6693a",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/027.mp3"
+      },
+      {
+        "surah": 28,
+        "file": "kouchi-warsh-murattal-028.mp3",
+        "bytes": 25605471,
+        "sha256": "d26d08521984323b57e9366829b7c26857c8b3656a5fdd02de810463507be7ba",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/028.mp3"
+      },
+      {
+        "surah": 29,
+        "file": "kouchi-warsh-murattal-029.mp3",
+        "bytes": 20179110,
+        "sha256": "39da48033753e55d8430df3336353d43f63995cd8e842e69d76ae8f70a932a8e",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/029.mp3"
+      },
+      {
+        "surah": 30,
+        "file": "kouchi-warsh-murattal-030.mp3",
+        "bytes": 17150993,
+        "sha256": "d48055f10767550ae6410cad4df50eab9ecb6d9618185058652a1acffb29f456",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/030.mp3"
+      },
+      {
+        "surah": 31,
+        "file": "kouchi-warsh-murattal-031.mp3",
+        "bytes": 10227915,
+        "sha256": "bcd1bde8b8e9443d257287524578c46e8ef261c8593bee5fef477da4aa97a1cc",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/031.mp3"
+      },
+      {
+        "surah": 32,
+        "file": "kouchi-warsh-murattal-032.mp3",
+        "bytes": 7252467,
+        "sha256": "c021717ac4eefad1951af8bc740a5ec371bc72f0c1764eaffd4610a696247a1b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/032.mp3"
+      },
+      {
+        "surah": 33,
+        "file": "kouchi-warsh-murattal-033.mp3",
+        "bytes": 25151568,
+        "sha256": "881a6498130738a974e78ccac755aa3feed78dc1d416ac9f76db0634e75c71b1",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/033.mp3"
+      },
+      {
+        "surah": 34,
+        "file": "kouchi-warsh-murattal-034.mp3",
+        "bytes": 15839016,
+        "sha256": "270657a1182baeb3f895c3cb940ca9aff7965fc543a8912ec817fecc3f1c013b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/034.mp3"
+      },
+      {
+        "surah": 35,
+        "file": "kouchi-warsh-murattal-035.mp3",
+        "bytes": 15405592,
+        "sha256": "58bdc3810974690ffef833ef929dc046976e690439f7ae704f9aab7cf50be96c",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/035.mp3"
+      },
+      {
+        "surah": 36,
+        "file": "kouchi-warsh-murattal-036.mp3",
+        "bytes": 15141444,
+        "sha256": "830e672ff8d3fc4723e20719f11249c259479a46ba3ac7aac7cffdb9e757caaf",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/036.mp3"
+      },
+      {
+        "surah": 37,
+        "file": "kouchi-warsh-murattal-037.mp3",
+        "bytes": 19074860,
+        "sha256": "28d8a2de26de0faf82a3204277e5a2d366ecca8ce185b5ca76bd683a392a026c",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/037.mp3"
+      },
+      {
+        "surah": 38,
+        "file": "kouchi-warsh-murattal-038.mp3",
+        "bytes": 14753156,
+        "sha256": "850de4c1d4d85ddd36d5d71a4efd3e97902369f19de879ec925d8e519be669f1",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/038.mp3"
+      },
+      {
+        "surah": 39,
+        "file": "kouchi-warsh-murattal-039.mp3",
+        "bytes": 22042369,
+        "sha256": "3869357969c32284f8fe72fcd4622517d5c12b8a41dd990b4b0889b0fb8c9cc1",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/039.mp3"
+      },
+      {
+        "surah": 40,
+        "file": "kouchi-warsh-murattal-040.mp3",
+        "bytes": 24618249,
+        "sha256": "9731755ddd82cc5019ced31a54789a8b1e341bea015e320e2a309142cd417aad",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/040.mp3"
+      },
+      {
+        "surah": 41,
+        "file": "kouchi-warsh-murattal-041.mp3",
+        "bytes": 16760619,
+        "sha256": "c795b8e4e578c30adaa75abf795790bfbd48f74a9a9d66777d92dcd6abd70902",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/041.mp3"
+      },
+      {
+        "surah": 42,
+        "file": "kouchi-warsh-murattal-042.mp3",
+        "bytes": 17013903,
+        "sha256": "eb7709776876da6fe5832e064e0cb3ac329eb726ecc164c70604007a4e02d67e",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/042.mp3"
+      },
+      {
+        "surah": 43,
+        "file": "kouchi-warsh-murattal-043.mp3",
+        "bytes": 15852395,
+        "sha256": "98f3f1e3a58ea442afb66c80abc3110e249a8c545a1c6d2b698706a7a56abfde",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/043.mp3"
+      },
+      {
+        "surah": 44,
+        "file": "kouchi-warsh-murattal-044.mp3",
+        "bytes": 6794383,
+        "sha256": "8d07a2de86a27796b69da777c0bed928b95a3f23f9bc601e18c87733d1c49d89",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/044.mp3"
+      },
+      {
+        "surah": 45,
+        "file": "kouchi-warsh-murattal-045.mp3",
+        "bytes": 8926812,
+        "sha256": "eab9d72eab5dffbac0d8c51fd61c42e57ca4825d7a155b04824c4040211aea03",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/045.mp3"
+      },
+      {
+        "surah": 46,
+        "file": "kouchi-warsh-murattal-046.mp3",
+        "bytes": 11683669,
+        "sha256": "640eb3fee4c57c935e1a1fbcfb6989921d00d7676fac54c637e3a8be299ad7b4",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/046.mp3"
+      },
+      {
+        "surah": 47,
+        "file": "kouchi-warsh-murattal-047.mp3",
+        "bytes": 9905670,
+        "sha256": "785e766d4bb4c2c942ee1df49e99da041253d21348107515cd3e8277775008bf",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/047.mp3"
+      },
+      {
+        "surah": 48,
+        "file": "kouchi-warsh-murattal-048.mp3",
+        "bytes": 10199077,
+        "sha256": "ddc75271e09509cea07b77cf2922d82b912a0662258dddac304b587e99fcbea3",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/048.mp3"
+      },
+      {
+        "surah": 49,
+        "file": "kouchi-warsh-murattal-049.mp3",
+        "bytes": 7348598,
+        "sha256": "31c5b9958f7a3696263cdc127e1e374e5847656f735087b8c8832021c78be973",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/049.mp3"
+      },
+      {
+        "surah": 50,
+        "file": "kouchi-warsh-murattal-050.mp3",
+        "bytes": 7225711,
+        "sha256": "9900bf72cef150116fd229968376dac75bc7bd4679dd3b28d62a116dbfff78ff",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/050.mp3"
+      },
+      {
+        "surah": 51,
+        "file": "kouchi-warsh-murattal-051.mp3",
+        "bytes": 6916428,
+        "sha256": "8df6015075c1d195bd506c3bb68a8b2c281972c485abb667ab616afb1db2ca97",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/051.mp3"
+      },
+      {
+        "surah": 52,
+        "file": "kouchi-warsh-murattal-052.mp3",
+        "bytes": 6156574,
+        "sha256": "16cdaab452d52c64a7151ce2ca23b1418df327b75de17fa0cb2b4cfec24fd855",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/052.mp3"
+      },
+      {
+        "surah": 53,
+        "file": "kouchi-warsh-murattal-053.mp3",
+        "bytes": 7023005,
+        "sha256": "acf9c991d7f003d659f4684d446eda036d0e811240e68479a968a3254db0358c",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/053.mp3"
+      },
+      {
+        "surah": 54,
+        "file": "kouchi-warsh-murattal-054.mp3",
+        "bytes": 6679025,
+        "sha256": "be3398778f15f72b6d87d2e34d754af0a8ef00a4f96c3735a960c2326f58b774",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/054.mp3"
+      },
+      {
+        "surah": 55,
+        "file": "kouchi-warsh-murattal-055.mp3",
+        "bytes": 8949381,
+        "sha256": "a47c5eea77cda2f66338b29f29dd6f08d28b145bdd37f0a0c7a958f3055a4c13",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/055.mp3"
+      },
+      {
+        "surah": 56,
+        "file": "kouchi-warsh-murattal-056.mp3",
+        "bytes": 8901316,
+        "sha256": "ca490312a077b478ed7231493a8ccc5a81de993cc53d9c507747d529433455f9",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/056.mp3"
+      },
+      {
+        "surah": 57,
+        "file": "kouchi-warsh-murattal-057.mp3",
+        "bytes": 10964361,
+        "sha256": "c48536178a78fff1c6b96aad2af996ce93e84545c544bfa1f277c6be02f0e7c2",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/057.mp3"
+      },
+      {
+        "surah": 58,
+        "file": "kouchi-warsh-murattal-058.mp3",
+        "bytes": 9432126,
+        "sha256": "63ea9bb49b92a82f0f16fbb9b3355cfbd02e4618ab85bf591bca23bf51410f56",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/058.mp3"
+      },
+      {
+        "surah": 59,
+        "file": "kouchi-warsh-murattal-059.mp3",
+        "bytes": 9358980,
+        "sha256": "c2ed305c6ef71c6d9aac783ee3614ac3908871d74ded03263565be340dd503cd",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/059.mp3"
+      },
+      {
+        "surah": 60,
+        "file": "kouchi-warsh-murattal-060.mp3",
+        "bytes": 8996614,
+        "sha256": "28ecebf573f2096bc77f03d7a1346f9d17dccd812ab035cdbbe87695a2e798f9",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/060.mp3"
+      },
+      {
+        "surah": 61,
+        "file": "kouchi-warsh-murattal-061.mp3",
+        "bytes": 4514414,
+        "sha256": "0b9ab4579647b71e5763aa3fc5c41d7509c9d15ae2b1ef745cdefc42e5f1c70a",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/061.mp3"
+      },
+      {
+        "surah": 62,
+        "file": "kouchi-warsh-murattal-062.mp3",
+        "bytes": 3720294,
+        "sha256": "f171cd2e9eff8f90c77b4339cc56abf4827af583fa836de31ec55190d182e248",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/062.mp3"
+      },
+      {
+        "surah": 63,
+        "file": "kouchi-warsh-murattal-063.mp3",
+        "bytes": 3970654,
+        "sha256": "a6f77707b6e7e416735105c069018380aa043f8c0f3cb441aa0a09209290875b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/063.mp3"
+      },
+      {
+        "surah": 64,
+        "file": "kouchi-warsh-murattal-064.mp3",
+        "bytes": 4681601,
+        "sha256": "4c1137f97b0e1214585c7bae2496515de958969c95ba644cd6427629fdfdc525",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/064.mp3"
+      },
+      {
+        "surah": 65,
+        "file": "kouchi-warsh-murattal-065.mp3",
+        "bytes": 5667146,
+        "sha256": "ead1c1fd9597ec7f100485c0b0548bf6e032a9e7489c9e2ab01da3c8d8b345da",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/065.mp3"
+      },
+      {
+        "surah": 66,
+        "file": "kouchi-warsh-murattal-066.mp3",
+        "bytes": 5359111,
+        "sha256": "58b615b63c6eded77433bddb71422e9555c4c76c40797d0103c046ae49c79e9b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/066.mp3"
+      },
+      {
+        "surah": 67,
+        "file": "kouchi-warsh-murattal-067.mp3",
+        "bytes": 5499126,
+        "sha256": "6582febac44da0d7219e086909a2f280070eb275f281d26867a03ba37311ed20",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/067.mp3"
+      },
+      {
+        "surah": 68,
+        "file": "kouchi-warsh-murattal-068.mp3",
+        "bytes": 5372903,
+        "sha256": "548d4662c5566d1e86fb0180a37c5b4d4b20acd4be92d9d66d5ba0b69d3349e9",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/068.mp3"
+      },
+      {
+        "surah": 69,
+        "file": "kouchi-warsh-murattal-069.mp3",
+        "bytes": 4798210,
+        "sha256": "629aaf384a548d9389f40c81e84a8279f596e9fd68dc5941f28215545b83abe7",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/069.mp3"
+      },
+      {
+        "surah": 70,
+        "file": "kouchi-warsh-murattal-070.mp3",
+        "bytes": 3783406,
+        "sha256": "51b9557f284c006e8dab0d100fbd811a6825c09d55e0f115b92be573b45784ac",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/070.mp3"
+      },
+      {
+        "surah": 71,
+        "file": "kouchi-warsh-murattal-071.mp3",
+        "bytes": 3854453,
+        "sha256": "ace454e975195b98ba0895805c8159fe7546a25fa12600bb61e33f4dbb114219",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/071.mp3"
+      },
+      {
+        "surah": 72,
+        "file": "kouchi-warsh-murattal-072.mp3",
+        "bytes": 4441689,
+        "sha256": "6d338d0039511f765a90834467d2915b890967dc911b28f3ca6d7df38c3700b4",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/072.mp3"
+      },
+      {
+        "surah": 73,
+        "file": "kouchi-warsh-murattal-073.mp3",
+        "bytes": 3276842,
+        "sha256": "eac18f1997da043c8369f6df9745d367cdc2d6a8e9c6c7ed4b85b7490976b02e",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/073.mp3"
+      },
+      {
+        "surah": 74,
+        "file": "kouchi-warsh-murattal-074.mp3",
+        "bytes": 4503972,
+        "sha256": "f2ce5fe20c51f1f69f0602374ed6c783dc9910112a88ede5214a665e74e344a0",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/074.mp3"
+      },
+      {
+        "surah": 75,
+        "file": "kouchi-warsh-murattal-075.mp3",
+        "bytes": 2711341,
+        "sha256": "f4e87458c9ef98467dae6d995fbd56f075d68eaaf5396b88c3bebb0501c4da94",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/075.mp3"
+      },
+      {
+        "surah": 76,
+        "file": "kouchi-warsh-murattal-076.mp3",
+        "bytes": 4478470,
+        "sha256": "8a15ce066d562203c8df6f93bdcf4e81bd861c2d64d3868baaea41c84b64eb65",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/076.mp3"
+      },
+      {
+        "surah": 77,
+        "file": "kouchi-warsh-murattal-077.mp3",
+        "bytes": 3397631,
+        "sha256": "8319e6bb2c51cbc68be20b24b49119a528540cd9da6f86497605c0be5f0c1a08",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/077.mp3"
+      },
+      {
+        "surah": 78,
+        "file": "kouchi-warsh-murattal-078.mp3",
+        "bytes": 3461158,
+        "sha256": "7e2bf4be2541bd834afb8c233fa8f63de5bdefc3e344dcf1b82f74486c76c788",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/078.mp3"
+      },
+      {
+        "surah": 79,
+        "file": "kouchi-warsh-murattal-079.mp3",
+        "bytes": 3282691,
+        "sha256": "c2d276c3410a77547df943ee9bb122324320808a19ff960835c6574641a49ca5",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/079.mp3"
+      },
+      {
+        "surah": 80,
+        "file": "kouchi-warsh-murattal-080.mp3",
+        "bytes": 2697126,
+        "sha256": "b995a8e307abb024b6dee9b925e6f9157e2efa5b3a16daac8e7a81ef7b457b59",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/080.mp3"
+      },
+      {
+        "surah": 81,
+        "file": "kouchi-warsh-murattal-081.mp3",
+        "bytes": 2010422,
+        "sha256": "c9b82bd38c73a09f8ce3d8bbadadce1ad1937c1e2a49905fec0971196eb0dc15",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/081.mp3"
+      },
+      {
+        "surah": 82,
+        "file": "kouchi-warsh-murattal-082.mp3",
+        "bytes": 1549832,
+        "sha256": "1e845e1f4224cca6c0112ae8ca1add1322e8f24626330b316994ff6a306d488e",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/082.mp3"
+      },
+      {
+        "surah": 83,
+        "file": "kouchi-warsh-murattal-083.mp3",
+        "bytes": 3362942,
+        "sha256": "b8d023adc6c90a99f3382498b1d3a491cae916090ca735e6860fd93c854cc818",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/083.mp3"
+      },
+      {
+        "surah": 84,
+        "file": "kouchi-warsh-murattal-084.mp3",
+        "bytes": 1946476,
+        "sha256": "34e8f18018ecabe8568786d0f583e98bf5af4cfd1c0a9674a66e4db58267af65",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/084.mp3"
+      },
+      {
+        "surah": 85,
+        "file": "kouchi-warsh-murattal-085.mp3",
+        "bytes": 1960266,
+        "sha256": "0452f60a2d2065efb9a90d805c5cf17d00c1c7628f81a3bae18f113d9978ae85",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/085.mp3"
+      },
+      {
+        "surah": 86,
+        "file": "kouchi-warsh-murattal-086.mp3",
+        "bytes": 1209193,
+        "sha256": "b91145e8cc9046251da8c929bcdcf32d228573251b811af0b0a383c105ed2b04",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/086.mp3"
+      },
+      {
+        "surah": 87,
+        "file": "kouchi-warsh-murattal-087.mp3",
+        "bytes": 1277320,
+        "sha256": "2ba0a8c438b26527316270757c8ffec058d7b3d80701ae7b73c561dca812cdbf",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/087.mp3"
+      },
+      {
+        "surah": 88,
+        "file": "kouchi-warsh-murattal-088.mp3",
+        "bytes": 1655160,
+        "sha256": "793641a09cd0ea07071194dff7cad031d652c0004e14b3ac178aced4ccd24263",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/088.mp3"
+      },
+      {
+        "surah": 89,
+        "file": "kouchi-warsh-murattal-089.mp3",
+        "bytes": 2437575,
+        "sha256": "40ced2c3f47461e96c905120ccc795bb325d3ecb47320e6bf913bc8265bf6162",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/089.mp3"
+      },
+      {
+        "surah": 90,
+        "file": "kouchi-warsh-murattal-090.mp3",
+        "bytes": 1509288,
+        "sha256": "b8134151a629e9c13b40248f081284681a42dba12c5f4dec996bf92aaa825f1b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/090.mp3"
+      },
+      {
+        "surah": 91,
+        "file": "kouchi-warsh-murattal-091.mp3",
+        "bytes": 1049534,
+        "sha256": "146a524288aa65246cc888a7e566a194f3b297c52d0731c6f5ad7851b283b763",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/091.mp3"
+      },
+      {
+        "surah": 92,
+        "file": "kouchi-warsh-murattal-092.mp3",
+        "bytes": 1367599,
+        "sha256": "922c214ebdc44dda50ebcd6d50c21a23c8578b55b50795ca052a95618fb36a4d",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/092.mp3"
+      },
+      {
+        "surah": 93,
+        "file": "kouchi-warsh-murattal-093.mp3",
+        "bytes": 830103,
+        "sha256": "b2c76c4b5b184d204692a22e8ecfafd12a0359e28d6155c64f44cdd03cccef9b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/093.mp3"
+      },
+      {
+        "surah": 94,
+        "file": "kouchi-warsh-murattal-094.mp3",
+        "bytes": 487797,
+        "sha256": "b3076122bc47c2217cd87b2e5567e2f600e913a9fe5c7948621820038ee09003",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/094.mp3"
+      },
+      {
+        "surah": 95,
+        "file": "kouchi-warsh-murattal-095.mp3",
+        "bytes": 624885,
+        "sha256": "f1bfc3af3870b9a25ceb15e1d22c618f986fb13bb36702c5929caf31f21b0ec1",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/095.mp3"
+      },
+      {
+        "surah": 96,
+        "file": "kouchi-warsh-murattal-096.mp3",
+        "bytes": 1250571,
+        "sha256": "f2cd805408e5c5995800fc2f13a6dd8be79bbcfaf337c2d7ae13e871b1f9d846",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/096.mp3"
+      },
+      {
+        "surah": 97,
+        "file": "kouchi-warsh-murattal-097.mp3",
+        "bytes": 542130,
+        "sha256": "30c6ad8687d78afe15df39d36b0c6f59661097769131ad6cd51f2b4953ecdbd2",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/097.mp3"
+      },
+      {
+        "surah": 98,
+        "file": "kouchi-warsh-murattal-098.mp3",
+        "bytes": 1603750,
+        "sha256": "15fa2b5b80cfb8967373004744d72b6c45bf2264bf6a91192ac8b48dd9c51eb0",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/098.mp3"
+      },
+      {
+        "surah": 99,
+        "file": "kouchi-warsh-murattal-099.mp3",
+        "bytes": 666685,
+        "sha256": "773469a08b14c1cef58093619c0df185ace71b858f33316e0648f3c439083d16",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/099.mp3"
+      },
+      {
+        "surah": 100,
+        "file": "kouchi-warsh-murattal-100.mp3",
+        "bytes": 757800,
+        "sha256": "5f8df374d772dacd0e224a0697e2d857f697977e918bc6b2a884d3c8d984b2c5",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/100.mp3"
+      },
+      {
+        "surah": 101,
+        "file": "kouchi-warsh-murattal-101.mp3",
+        "bytes": 677133,
+        "sha256": "7843e027a1a60b3f8ee50bb0d2f9693e9d491e257f2f2438c93bfd49d683d394",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/101.mp3"
+      },
+      {
+        "surah": 102,
+        "file": "kouchi-warsh-murattal-102.mp3",
+        "bytes": 593961,
+        "sha256": "0a4266c5a16c9ff4a170fdb9f06b8b94a73bf9b115b4059a46b19b31ff8d86fd",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/102.mp3"
+      },
+      {
+        "surah": 103,
+        "file": "kouchi-warsh-murattal-103.mp3",
+        "bytes": 305565,
+        "sha256": "58fd0d53e54daf1eab4281b56481d46adfac81a2095630890dda06a8137ecb9b",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/103.mp3"
+      },
+      {
+        "surah": 104,
+        "file": "kouchi-warsh-murattal-104.mp3",
+        "bytes": 617365,
+        "sha256": "b90e00d82f0e47c7c62ba3ec36f99fc4daf90abc5a7ffff277c4cc5a2f6dc538",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/104.mp3"
+      },
+      {
+        "surah": 105,
+        "file": "kouchi-warsh-murattal-105.mp3",
+        "bytes": 452267,
+        "sha256": "7a9eb72158ee6b3e33c15469a204cd7cd8acdbe19737fc699022952e4c3beb6d",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/105.mp3"
+      },
+      {
+        "surah": 106,
+        "file": "kouchi-warsh-murattal-106.mp3",
+        "bytes": 480272,
+        "sha256": "8d68cc51aed6f4bca6b379667839d66345f4c1b2ddb27b79eeae0786aba38a96",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/106.mp3"
+      },
+      {
+        "surah": 107,
+        "file": "kouchi-warsh-murattal-107.mp3",
+        "bytes": 556759,
+        "sha256": "9d9975d100832217a13688da188155f16047e54a4faa2ccd655e2a95da126189",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/107.mp3"
+      },
+      {
+        "surah": 108,
+        "file": "kouchi-warsh-murattal-108.mp3",
+        "bytes": 260428,
+        "sha256": "571a6918042f2610ef3c85fe83b5734e399a383a90a3722bcd32c0c76685c9d7",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/108.mp3"
+      },
+      {
+        "surah": 109,
+        "file": "kouchi-warsh-murattal-109.mp3",
+        "bytes": 614858,
+        "sha256": "691f598ebe5f1ce333c9f47b2b98792ff6af50751b0ed89cb14aca5abe748d38",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/109.mp3"
+      },
+      {
+        "surah": 110,
+        "file": "kouchi-warsh-murattal-110.mp3",
+        "bytes": 364497,
+        "sha256": "d565888ee440490f25e912c6e6438665cdba71ce77787acd3a4e8bd77a6a97a4",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/110.mp3"
+      },
+      {
+        "surah": 111,
+        "file": "kouchi-warsh-murattal-111.mp3",
+        "bytes": 433461,
+        "sha256": "4aa36c3f09db618ec774a9db6c713f8200e9ba18beddedb3b39d18d9fbee35d4",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/111.mp3"
+      },
+      {
+        "surah": 112,
+        "file": "kouchi-warsh-murattal-112.mp3",
+        "bytes": 206510,
+        "sha256": "55824bdfef16954419b5f8c7f76e5a1f351c9c6b1d9444a2cfaad3f64f677b3c",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/112.mp3"
+      },
+      {
+        "surah": 113,
+        "file": "kouchi-warsh-murattal-113.mp3",
+        "bytes": 329389,
+        "sha256": "b05794ba20def6ce3fe29b9c77221b6eca065f2ab3727076437e26e3c620eee6",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/113.mp3"
+      },
+      {
+        "surah": 114,
+        "file": "kouchi-warsh-murattal-114.mp3",
+        "bytes": 429698,
+        "sha256": "52a9e8d0e0d73dd2b908b87befdae2da7f9d32c5c011485f19b6c8a55c6d9ea2",
+        "source": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/114.mp3"
+      }
+    ],
+    "qazabri-warsh-murattal": [
+      {
+        "surah": 1,
+        "file": "qazabri-warsh-murattal-001.mp3",
+        "bytes": 878901,
+        "sha256": "bbfe75af30c458d71d58e63f26e6fef5f6883dc637c31bf30b28c9dd0217ee37",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/001.mp3"
+      },
+      {
+        "surah": 2,
+        "file": "qazabri-warsh-murattal-002.mp3",
+        "bytes": 147277047,
+        "sha256": "09f73658ddb3b681539598211aec491e23fddf644d74840b01e4bf4c560d7c17",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/002.mp3"
+      },
+      {
+        "surah": 3,
+        "file": "qazabri-warsh-murattal-003.mp3",
+        "bytes": 84402191,
+        "sha256": "fcd78ffe53c349b9ef383ab2d645eed9abeb360e29aadd6402bdec67fc85f98b",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/003.mp3"
+      },
+      {
+        "surah": 4,
+        "file": "qazabri-warsh-murattal-004.mp3",
+        "bytes": 87665198,
+        "sha256": "aa88e5b0e37d55a50f8fc567b511d41e5f92073d2a3769f97eb793c5677ba098",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/004.mp3"
+      },
+      {
+        "surah": 5,
+        "file": "qazabri-warsh-murattal-005.mp3",
+        "bytes": 67566379,
+        "sha256": "c22503796a1ede83dcb125954080852ec71fa8533861b619022ef592e68d299e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/005.mp3"
+      },
+      {
+        "surah": 6,
+        "file": "qazabri-warsh-murattal-006.mp3",
+        "bytes": 71656525,
+        "sha256": "86251f82395bae0dc3a5395991e07c8bb6c1d7f8aa5270592f29a96f5940577f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/006.mp3"
+      },
+      {
+        "surah": 7,
+        "file": "qazabri-warsh-murattal-007.mp3",
+        "bytes": 82176140,
+        "sha256": "1c9a8b5e63a91a51535817b0808b8b197265f756306c340fe135c6a03e48606e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/007.mp3"
+      },
+      {
+        "surah": 8,
+        "file": "qazabri-warsh-murattal-008.mp3",
+        "bytes": 31165058,
+        "sha256": "089d16f7c589389cac28b621449c51e6a7dbfa4491bc0841cee258e84bfb95ac",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/008.mp3"
+      },
+      {
+        "surah": 9,
+        "file": "qazabri-warsh-murattal-009.mp3",
+        "bytes": 59813235,
+        "sha256": "4eafe9219d974a95d81dad4e3ea89e196f4bf11d1cd8138575823d722fb5200d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/009.mp3"
+      },
+      {
+        "surah": 10,
+        "file": "qazabri-warsh-murattal-010.mp3",
+        "bytes": 44488340,
+        "sha256": "1b0ae39b98aa92c2a2f8778888fb44607f9c3d7cac4d9ce4816efbba257ce5af",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/010.mp3"
+      },
+      {
+        "surah": 11,
+        "file": "qazabri-warsh-murattal-011.mp3",
+        "bytes": 49159450,
+        "sha256": "bd9887bae8947d5f51da06d52f8585da92be1915b3331f15adfb1be8ccc99b27",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/011.mp3"
+      },
+      {
+        "surah": 12,
+        "file": "qazabri-warsh-murattal-012.mp3",
+        "bytes": 40839138,
+        "sha256": "2a473bbe9f3b8bf1bd449d25768c0eb5b5f6609792f8424f711d2f75e60b5cb1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/012.mp3"
+      },
+      {
+        "surah": 13,
+        "file": "qazabri-warsh-murattal-013.mp3",
+        "bytes": 19603470,
+        "sha256": "4432b28fc1a876a074403e41dc719ab51c1788d58eccfde5eac863a47714ac66",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/013.mp3"
+      },
+      {
+        "surah": 14,
+        "file": "qazabri-warsh-murattal-014.mp3",
+        "bytes": 21867973,
+        "sha256": "53497f41e7066749688156137f03360aa04ca49ac4a8c66318f3613b4362c9b6",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/014.mp3"
+      },
+      {
+        "surah": 15,
+        "file": "qazabri-warsh-murattal-015.mp3",
+        "bytes": 16848283,
+        "sha256": "a869f7e41c9c26bd22ecb10b72b1f04990353eeed4dd2c0221d2e53ff363ac83",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/015.mp3"
+      },
+      {
+        "surah": 16,
+        "file": "qazabri-warsh-murattal-016.mp3",
+        "bytes": 42747960,
+        "sha256": "d766a09dbd6847cb5343d6632eb8ef155019b1643bad6a35f92a71b69987c94a",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/016.mp3"
+      },
+      {
+        "surah": 17,
+        "file": "qazabri-warsh-murattal-017.mp3",
+        "bytes": 34801720,
+        "sha256": "16051152033f370e063fae12b0ce4abac7b3b0a3319d58f2077bcb3974fccef9",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/017.mp3"
+      },
+      {
+        "surah": 18,
+        "file": "qazabri-warsh-murattal-018.mp3",
+        "bytes": 35365964,
+        "sha256": "80ddf29f5bb7d15034c65408ca6fc8c054ad6e23fb9ccba4bede5b833ced99c3",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/018.mp3"
+      },
+      {
+        "surah": 19,
+        "file": "qazabri-warsh-murattal-019.mp3",
+        "bytes": 21631825,
+        "sha256": "cd31e5e4011dbe4be75d2b2bb16000bd05bf883dc26f81dcb0e0122e758939d1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/019.mp3"
+      },
+      {
+        "surah": 20,
+        "file": "qazabri-warsh-murattal-020.mp3",
+        "bytes": 29077348,
+        "sha256": "94532fa657a4ccfe9cd621b312c8805c3fe491a314c6c5cb8917ae4003886051",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/020.mp3"
+      },
+      {
+        "surah": 21,
+        "file": "qazabri-warsh-murattal-021.mp3",
+        "bytes": 29210265,
+        "sha256": "dcdbd7e9a661b39ae660164fbb4eecf15bea630b710c53ce884de483ca368608",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/021.mp3"
+      },
+      {
+        "surah": 22,
+        "file": "qazabri-warsh-murattal-022.mp3",
+        "bytes": 28369328,
+        "sha256": "f841246946515b771bf7bb4379872fa7667ea6386c7aa39e00c255e7782d71fc",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/022.mp3"
+      },
+      {
+        "surah": 23,
+        "file": "qazabri-warsh-murattal-023.mp3",
+        "bytes": 24274168,
+        "sha256": "ac9ec1b2f3eb7860257c0bdd35116e81ae1c2f6dc1dc8c0a66bb5645d78e5b2f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/023.mp3"
+      },
+      {
+        "surah": 24,
+        "file": "qazabri-warsh-murattal-024.mp3",
+        "bytes": 31053461,
+        "sha256": "eeedf422411105b651414607d2c79cdc2a4d9694926d9737c7294efe68a2aac8",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/024.mp3"
+      },
+      {
+        "surah": 25,
+        "file": "qazabri-warsh-murattal-025.mp3",
+        "bytes": 20128428,
+        "sha256": "27525247a072e425c6c8958d04b73bc9c76de86ec1c3cde896382fd84bb72af7",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/025.mp3"
+      },
+      {
+        "surah": 26,
+        "file": "qazabri-warsh-murattal-026.mp3",
+        "bytes": 29781199,
+        "sha256": "cd20324cacffc0ba4d9802d5e7b612d704e3e91fe5f6b6c80e1e045d90315169",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/026.mp3"
+      },
+      {
+        "surah": 27,
+        "file": "qazabri-warsh-murattal-027.mp3",
+        "bytes": 31592383,
+        "sha256": "54fe55dfeab67588d57db985a5765fb1ec94dd20f9c4dc428b5ec693f63f7a5c",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/027.mp3"
+      },
+      {
+        "surah": 28,
+        "file": "qazabri-warsh-murattal-028.mp3",
+        "bytes": 31683327,
+        "sha256": "baad9c63085345acf7ed39a108786342012a5fdad3dd4a9f86a9d2d6be8a391f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/028.mp3"
+      },
+      {
+        "surah": 29,
+        "file": "qazabri-warsh-murattal-029.mp3",
+        "bytes": 22321462,
+        "sha256": "611d50217c0c15f05e6f43701db78a3a6eb407bca2f97d2d3bd4f6fed0928d13",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/029.mp3"
+      },
+      {
+        "surah": 30,
+        "file": "qazabri-warsh-murattal-030.mp3",
+        "bytes": 18786359,
+        "sha256": "e21bec21a4c0db447b39a452e71c6476d3b23d5cc575e18a95ff1df5bd79953d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/030.mp3"
+      },
+      {
+        "surah": 31,
+        "file": "qazabri-warsh-murattal-031.mp3",
+        "bytes": 11728282,
+        "sha256": "ee5e1460cc9fb26f3807c6247c491de3bc995a6d544bcb600d1db48abb496cd6",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/031.mp3"
+      },
+      {
+        "surah": 32,
+        "file": "qazabri-warsh-murattal-032.mp3",
+        "bytes": 8226204,
+        "sha256": "d99e23bd5731275e4c4214a59b65f548cef664291388757ac9b077757f946b1d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/032.mp3"
+      },
+      {
+        "surah": 33,
+        "file": "qazabri-warsh-murattal-033.mp3",
+        "bytes": 29342339,
+        "sha256": "bfdfe026474ebed02963f5c2a659dad4333db311918703840657e4e3275a6065",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/033.mp3"
+      },
+      {
+        "surah": 34,
+        "file": "qazabri-warsh-murattal-034.mp3",
+        "bytes": 19128666,
+        "sha256": "e9abc0cc0284d8265f9d61987578c478bd470eb8b12fdc23cce654530a9b1e24",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/034.mp3"
+      },
+      {
+        "surah": 35,
+        "file": "qazabri-warsh-murattal-035.mp3",
+        "bytes": 16806903,
+        "sha256": "2e89e566153f7880909237abd5123a93dca34f7292f16d8cde882d647a6ef143",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/035.mp3"
+      },
+      {
+        "surah": 36,
+        "file": "qazabri-warsh-murattal-036.mp3",
+        "bytes": 16039948,
+        "sha256": "691147e0746cfd485b4e5d16c01fda0c0d2aefd19ec1907e2ae3d9808ad181a9",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/036.mp3"
+      },
+      {
+        "surah": 37,
+        "file": "qazabri-warsh-murattal-037.mp3",
+        "bytes": 19450081,
+        "sha256": "826a8aabab4325f5c35662fb3003056b5dee33a46e7b416326b2dcc2ef40e4ac",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/037.mp3"
+      },
+      {
+        "surah": 38,
+        "file": "qazabri-warsh-murattal-038.mp3",
+        "bytes": 16760507,
+        "sha256": "e982c1b0d4d7c83853e4cd05a40c4be9ac73ec6a95b076b2d7a15a26a1bb46f9",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/038.mp3"
+      },
+      {
+        "surah": 39,
+        "file": "qazabri-warsh-murattal-039.mp3",
+        "bytes": 25450720,
+        "sha256": "8ac2963baa5428a608a1914741f6a03df01099be75beaad92c18fd480ec00d89",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/039.mp3"
+      },
+      {
+        "surah": 40,
+        "file": "qazabri-warsh-murattal-040.mp3",
+        "bytes": 27329444,
+        "sha256": "fd03026cf6c8352a683dacd571525f77f6fe0e71812e30270b351a063cc04103",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/040.mp3"
+      },
+      {
+        "surah": 41,
+        "file": "qazabri-warsh-murattal-041.mp3",
+        "bytes": 19254475,
+        "sha256": "fe23e4845b9557fc3bf1fb05fcdb3a282819b96186f03de70593a8041555feff",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/041.mp3"
+      },
+      {
+        "surah": 42,
+        "file": "qazabri-warsh-murattal-042.mp3",
+        "bytes": 20481186,
+        "sha256": "28876329ca693b0d252ffa7feac601d94965713dd82445e077a952bcdec70093",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/042.mp3"
+      },
+      {
+        "surah": 43,
+        "file": "qazabri-warsh-murattal-043.mp3",
+        "bytes": 21029967,
+        "sha256": "fcbac731bae2a3312ed1457ccd9519f373cf374dfc2a78e45f5f10dadf798c75",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/043.mp3"
+      },
+      {
+        "surah": 44,
+        "file": "qazabri-warsh-murattal-044.mp3",
+        "bytes": 8348667,
+        "sha256": "1dd5ba796177cecdb724d91509632baa33b5dfac211352be704f1d8619e8bfac",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/044.mp3"
+      },
+      {
+        "surah": 45,
+        "file": "qazabri-warsh-murattal-045.mp3",
+        "bytes": 11393500,
+        "sha256": "935ca05c07a4432ecb21702146197a4bf3ab9105698073119557f49b3c14d6c2",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/045.mp3"
+      },
+      {
+        "surah": 46,
+        "file": "qazabri-warsh-murattal-046.mp3",
+        "bytes": 15118769,
+        "sha256": "dcb4fe9f33b89b81647a89698834e1fedbbd77675dcb38bd946ffec61b5514c1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/046.mp3"
+      },
+      {
+        "surah": 47,
+        "file": "qazabri-warsh-murattal-047.mp3",
+        "bytes": 13301064,
+        "sha256": "95523a665cbf7d3f4f1541f8da13cb79becf11b3be86fd57a4865669562f8e84",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/047.mp3"
+      },
+      {
+        "surah": 48,
+        "file": "qazabri-warsh-murattal-048.mp3",
+        "bytes": 12872655,
+        "sha256": "ccc4922f3a1bc036ee6fb39fc87aba0c757cf1f10e67beb843a54ec8b8f7fb1e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/048.mp3"
+      },
+      {
+        "surah": 49,
+        "file": "qazabri-warsh-murattal-049.mp3",
+        "bytes": 9089709,
+        "sha256": "5f841648b334cbb045b6dba2ebe1dc053eaa0b3368432fe418035185acb84a86",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/049.mp3"
+      },
+      {
+        "surah": 50,
+        "file": "qazabri-warsh-murattal-050.mp3",
+        "bytes": 8635799,
+        "sha256": "4398b6bd90203fefca5bb1c64bd39e2c62dcf54f7633cd6878c87c44f955cc8f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/050.mp3"
+      },
+      {
+        "surah": 51,
+        "file": "qazabri-warsh-murattal-051.mp3",
+        "bytes": 8645837,
+        "sha256": "b0d4b6998c10111d8a164045b21fbd93b85dc80cb198383ae941fd82393e15d0",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/051.mp3"
+      },
+      {
+        "surah": 52,
+        "file": "qazabri-warsh-murattal-052.mp3",
+        "bytes": 7478473,
+        "sha256": "0d54156886bdc66b0fd5eae540dfe62a238d3deb4815735a084bb5a14e64fb9d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/052.mp3"
+      },
+      {
+        "surah": 53,
+        "file": "qazabri-warsh-murattal-053.mp3",
+        "bytes": 7600936,
+        "sha256": "1991869dfcf5f896728de7b1fd4ddcd3b9c51aa117d9adffe2abfd482fb8dbb8",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/053.mp3"
+      },
+      {
+        "surah": 54,
+        "file": "qazabri-warsh-murattal-054.mp3",
+        "bytes": 8082008,
+        "sha256": "744db49496042cf0288647d66dd9d17569698bfb9bc9990e1ddbda711b3bf73c",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/054.mp3"
+      },
+      {
+        "surah": 55,
+        "file": "qazabri-warsh-murattal-055.mp3",
+        "bytes": 10193539,
+        "sha256": "8f9f83d11c3a9fb5be1adc07dfeae148c0c11852ad6cc5600c145a8fd8d35ace",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/055.mp3"
+      },
+      {
+        "surah": 56,
+        "file": "qazabri-warsh-murattal-056.mp3",
+        "bytes": 9737546,
+        "sha256": "55afdd57a2561ab202c04029b49e89ab250a2d6fd00bcbc0468e03514b2d77ac",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/056.mp3"
+      },
+      {
+        "surah": 57,
+        "file": "qazabri-warsh-murattal-057.mp3",
+        "bytes": 12213116,
+        "sha256": "4111194f69e0fa8549b434a7183278a0163a562299a6a357981da582f13e1418",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/057.mp3"
+      },
+      {
+        "surah": 58,
+        "file": "qazabri-warsh-murattal-058.mp3",
+        "bytes": 10800836,
+        "sha256": "6ce0348956559f7cec1034cc56b97f1b1f5eff2951ce0c104842b77acb93a7c1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/058.mp3"
+      },
+      {
+        "surah": 59,
+        "file": "qazabri-warsh-murattal-059.mp3",
+        "bytes": 10410876,
+        "sha256": "fe676dc856c48b59bc866fb2a14e6b0203d92583d51e9a7f547f2911e91b8f21",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/059.mp3"
+      },
+      {
+        "surah": 60,
+        "file": "qazabri-warsh-murattal-060.mp3",
+        "bytes": 9116462,
+        "sha256": "e5a8ed65df120ef7ecbcb198bc0287181d30a360a0067a7353f773f6a834ae3f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/060.mp3"
+      },
+      {
+        "surah": 61,
+        "file": "qazabri-warsh-murattal-061.mp3",
+        "bytes": 5155039,
+        "sha256": "8305afa113ec6fae43a568efb6f174a89af32fb4aab6b7641aaff10a7d54201f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/061.mp3"
+      },
+      {
+        "surah": 62,
+        "file": "qazabri-warsh-murattal-062.mp3",
+        "bytes": 3893641,
+        "sha256": "00718645af215c4327ae08f88ee74362ee19961b4c42e4835539176cf63b01b0",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/062.mp3"
+      },
+      {
+        "surah": 63,
+        "file": "qazabri-warsh-murattal-063.mp3",
+        "bytes": 4454544,
+        "sha256": "c2f77156979bd1d41272a7538a6213043a5c3cdc684e0030004dea9b9e8b6f08",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/063.mp3"
+      },
+      {
+        "surah": 64,
+        "file": "qazabri-warsh-murattal-064.mp3",
+        "bytes": 5381577,
+        "sha256": "394f9a6cd8a051fde6d73046897ef2592e230245f3e1773e0f32e5c7c80e0719",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/064.mp3"
+      },
+      {
+        "surah": 65,
+        "file": "qazabri-warsh-murattal-065.mp3",
+        "bytes": 6491673,
+        "sha256": "ce47d080245bb9af7323ed3c8b87873ba21e1604eafbd4a059af8d58f7f33317",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/065.mp3"
+      },
+      {
+        "surah": 66,
+        "file": "qazabri-warsh-murattal-066.mp3",
+        "bytes": 6029411,
+        "sha256": "75a206c519b116c0c14e57c3df868c0a9259445307ab243d2f6027f3824020e1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/066.mp3"
+      },
+      {
+        "surah": 67,
+        "file": "qazabri-warsh-murattal-067.mp3",
+        "bytes": 7006598,
+        "sha256": "e03f1d4457adf763a517af9a1387bdea503faec93ddb67b56fc42b5e39d0a15d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/067.mp3"
+      },
+      {
+        "surah": 68,
+        "file": "qazabri-warsh-murattal-068.mp3",
+        "bytes": 6369629,
+        "sha256": "d44ccb1253368f0b3147d6fa866f3573df4fe6998e490d82429e7d8b92ee6bea",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/068.mp3"
+      },
+      {
+        "surah": 69,
+        "file": "qazabri-warsh-murattal-069.mp3",
+        "bytes": 5817924,
+        "sha256": "e05fdc73ac7543a57da34394049a09b0b7a904b3b3f6c016c7575f7e075241db",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/069.mp3"
+      },
+      {
+        "surah": 70,
+        "file": "qazabri-warsh-murattal-070.mp3",
+        "bytes": 4618800,
+        "sha256": "807cd52132173fc84ee8a0ce0b803ee949abbdc820efc56a203c63d794a148a3",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/070.mp3"
+      },
+      {
+        "surah": 71,
+        "file": "qazabri-warsh-murattal-071.mp3",
+        "bytes": 4783470,
+        "sha256": "9d9134cea5e10fa1b3175386c9ac9d4c7b46f84baab7550d9e2b011702fd725e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/071.mp3"
+      },
+      {
+        "surah": 72,
+        "file": "qazabri-warsh-murattal-072.mp3",
+        "bytes": 5974239,
+        "sha256": "c9d4af8b5e3c4e7988af7434bd634fbabaad80f4e411e5830ac955bb16d37bd1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/072.mp3"
+      },
+      {
+        "surah": 73,
+        "file": "qazabri-warsh-murattal-073.mp3",
+        "bytes": 4165316,
+        "sha256": "a46159b299975a3a584191f11ddea28858bf545ecaa10ffb178d2826c3550c26",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/073.mp3"
+      },
+      {
+        "surah": 74,
+        "file": "qazabri-warsh-murattal-074.mp3",
+        "bytes": 5499444,
+        "sha256": "9e7266debbeca06431d79740fccb29a68440377af78636d4d65fa05f9c03149d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/074.mp3"
+      },
+      {
+        "surah": 75,
+        "file": "qazabri-warsh-murattal-075.mp3",
+        "bytes": 3570140,
+        "sha256": "2cf75fab4960151a1ccbb13302b8c9bbf1d967b8bb24ef228fb5099ba0bfe6f8",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/075.mp3"
+      },
+      {
+        "surah": 76,
+        "file": "qazabri-warsh-murattal-076.mp3",
+        "bytes": 5763588,
+        "sha256": "8521890afb2bc62fa0df8b07d08c734d399353788f97357f7c7099e21bb3cda2",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/076.mp3"
+      },
+      {
+        "surah": 77,
+        "file": "qazabri-warsh-murattal-077.mp3",
+        "bytes": 4338768,
+        "sha256": "46b09bc6aaaf832012ad9f02216580bf5e876fd73981fb06943c9e82a54204d1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/077.mp3"
+      },
+      {
+        "surah": 78,
+        "file": "qazabri-warsh-murattal-078.mp3",
+        "bytes": 4191226,
+        "sha256": "2718d1c0d2f99f11df49a27d8c8250427fa8baba55a1070185c6384c0053695b",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/078.mp3"
+      },
+      {
+        "surah": 79,
+        "file": "qazabri-warsh-murattal-079.mp3",
+        "bytes": 4049540,
+        "sha256": "55ca7a549adf97d7368b097b5fc33a5f0cc55beefd4bbec8d31c9145cf62163b",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/079.mp3"
+      },
+      {
+        "surah": 80,
+        "file": "qazabri-warsh-murattal-080.mp3",
+        "bytes": 3342767,
+        "sha256": "3d4849a68220a929907cdee94ff5dc065607c8ca0165c846b6c7eaa09fe2744f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/080.mp3"
+      },
+      {
+        "surah": 81,
+        "file": "qazabri-warsh-murattal-081.mp3",
+        "bytes": 2272794,
+        "sha256": "e84bcc3903a4c60f5648f3d4fd061ee2b5365004a2bd338fe37ca223597c6618",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/081.mp3"
+      },
+      {
+        "surah": 82,
+        "file": "qazabri-warsh-murattal-082.mp3",
+        "bytes": 1781275,
+        "sha256": "32511fdc40a09aaf1c9fc0e3218eccfb62bb16f95eb6a6cb106fd76e5934deb1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/082.mp3"
+      },
+      {
+        "surah": 83,
+        "file": "qazabri-warsh-murattal-083.mp3",
+        "bytes": 3944217,
+        "sha256": "a37043af278ab604a8c3d6bac2ccb1d4c4571385054c559f59d9d358448f3888",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/083.mp3"
+      },
+      {
+        "surah": 84,
+        "file": "qazabri-warsh-murattal-084.mp3",
+        "bytes": 2350537,
+        "sha256": "a68321e61e1b81594acd36ee6b41e98826381c19089a3772eb5d11d121311c6c",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/084.mp3"
+      },
+      {
+        "surah": 85,
+        "file": "qazabri-warsh-murattal-085.mp3",
+        "bytes": 2182932,
+        "sha256": "796792d82f076f468de8a44d1aa03688d6c74b51391295a8b16754afb282ca95",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/085.mp3"
+      },
+      {
+        "surah": 86,
+        "file": "qazabri-warsh-murattal-086.mp3",
+        "bytes": 1382122,
+        "sha256": "3d2994f8d90af48a9dd9852ac51d09293778e5b7daa4631348fa64d5a5198427",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/086.mp3"
+      },
+      {
+        "surah": 87,
+        "file": "qazabri-warsh-murattal-087.mp3",
+        "bytes": 1458608,
+        "sha256": "2b02bd2b40efea16ccf8e526317ce2e21a22cebf22705433e78a2a2bb88b83c8",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/087.mp3"
+      },
+      {
+        "surah": 88,
+        "file": "qazabri-warsh-murattal-088.mp3",
+        "bytes": 1950133,
+        "sha256": "7ceb4a71c7078d77be5e37eedb7c6f087071d5c844f2266b3cd1118187d8d029",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/088.mp3"
+      },
+      {
+        "surah": 89,
+        "file": "qazabri-warsh-murattal-089.mp3",
+        "bytes": 2806944,
+        "sha256": "4fdb191ee320e571ea3049e5abc83b050f5b084f616ad363d40da65c630073c8",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/089.mp3"
+      },
+      {
+        "surah": 90,
+        "file": "qazabri-warsh-murattal-090.mp3",
+        "bytes": 1772078,
+        "sha256": "a44a5bad2ffe132c46f302abf2d0b22f2960915a90b02d36231c2799847360f8",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/090.mp3"
+      },
+      {
+        "surah": 91,
+        "file": "qazabri-warsh-murattal-091.mp3",
+        "bytes": 1180249,
+        "sha256": "e1292d92e136f56bc18217530d1754c3ce74a2091e8fc60ae8dec68565febcb9",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/091.mp3"
+      },
+      {
+        "surah": 92,
+        "file": "qazabri-warsh-murattal-092.mp3",
+        "bytes": 1642092,
+        "sha256": "893aa9b13dc2234044def6fe798a1d83445f8759abb6d45fc10166ebb595e4bb",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/092.mp3"
+      },
+      {
+        "surah": 93,
+        "file": "qazabri-warsh-murattal-093.mp3",
+        "bytes": 975447,
+        "sha256": "58b09af8d5a8e5989453e9ad60a6f3313ec22e8347ab9c30a2b1404e2e190e3d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/093.mp3"
+      },
+      {
+        "surah": 94,
+        "file": "qazabri-warsh-murattal-094.mp3",
+        "bytes": 533248,
+        "sha256": "f3ba72957eb646feccfea0ffa23a9b879ccba1a0f7d02c99326ad5600ae6eeec",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/094.mp3"
+      },
+      {
+        "surah": 95,
+        "file": "qazabri-warsh-murattal-095.mp3",
+        "bytes": 779005,
+        "sha256": "1e1fa1c2405da172e48d81dfcc280f9d82ffb55cc0c4eacc30fa7b52e552d0e1",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/095.mp3"
+      },
+      {
+        "surah": 96,
+        "file": "qazabri-warsh-murattal-096.mp3",
+        "bytes": 1650452,
+        "sha256": "5c2ab3b61b31997bbc373b1cf7b9e66bd13ab66a45df609ea3a60394ce06bde9",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/096.mp3"
+      },
+      {
+        "surah": 97,
+        "file": "qazabri-warsh-murattal-097.mp3",
+        "bytes": 679532,
+        "sha256": "17ed9c3b342065ce95608db95b9f0dfa1df92d7981658f273a91fedf4830db1a",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/097.mp3"
+      },
+      {
+        "surah": 98,
+        "file": "qazabri-warsh-murattal-098.mp3",
+        "bytes": 2003213,
+        "sha256": "397cdf6e7f16c829af7d2fe63e2ef6f2cc844bc3d3fcf9fe168346b63e3c31fd",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/098.mp3"
+      },
+      {
+        "surah": 99,
+        "file": "qazabri-warsh-murattal-099.mp3",
+        "bytes": 803252,
+        "sha256": "5cf13e8c9a6896da4e29a0c2b87796d1f43922e0d8c92f8cde5e3874c7c6bb29",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/099.mp3"
+      },
+      {
+        "surah": 100,
+        "file": "qazabri-warsh-murattal-100.mp3",
+        "bytes": 850898,
+        "sha256": "561eb333675ea45b27981cafecf7c714cc847cbd7f1a3edd81f1826737fd05f2",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/100.mp3"
+      },
+      {
+        "surah": 101,
+        "file": "qazabri-warsh-murattal-101.mp3",
+        "bytes": 875140,
+        "sha256": "b8d6da0ef406723c24fa00fba4909008e0da783e77c11269a841f4aaa880109e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/101.mp3"
+      },
+      {
+        "surah": 102,
+        "file": "qazabri-warsh-murattal-102.mp3",
+        "bytes": 670759,
+        "sha256": "bc22d82b4d896229cc106b72dc66fb4fba6ecdc67704eb872abe9766a690366a",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/102.mp3"
+      },
+      {
+        "surah": 103,
+        "file": "qazabri-warsh-murattal-103.mp3",
+        "bytes": 354360,
+        "sha256": "4b832750bce7c89f7e626c854a5b1e03f7a84d4904465c0491d0742ed93537ee",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/103.mp3"
+      },
+      {
+        "surah": 104,
+        "file": "qazabri-warsh-murattal-104.mp3",
+        "bytes": 777755,
+        "sha256": "8719cfdadef78c158b8d549e185b133697f79d769e08ac17ae565e1effe33c6d",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/104.mp3"
+      },
+      {
+        "surah": 105,
+        "file": "qazabri-warsh-murattal-105.mp3",
+        "bytes": 527394,
+        "sha256": "3bcf501768934525ac9b92e3a21cd2e9760e909ad4dada471670ffcf81b7825e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/105.mp3"
+      },
+      {
+        "surah": 106,
+        "file": "qazabri-warsh-murattal-106.mp3",
+        "bytes": 563339,
+        "sha256": "8cc6eea4c2b4a9e4ce75049d7f833e6294e578f7ec89cb91186c8a88065bdd63",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/106.mp3"
+      },
+      {
+        "surah": 107,
+        "file": "qazabri-warsh-murattal-107.mp3",
+        "bytes": 605136,
+        "sha256": "0aefefb1707ec1eefd4bf8fa4629967dbbe2dfa0579ac44d30777b39cefd893e",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/107.mp3"
+      },
+      {
+        "surah": 108,
+        "file": "qazabri-warsh-murattal-108.mp3",
+        "bytes": 306297,
+        "sha256": "1da769844e6cc2228021b14ea39cb77837c0d31e6a1f0da4d63d39afe487486f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/108.mp3"
+      },
+      {
+        "surah": 109,
+        "file": "qazabri-warsh-murattal-109.mp3",
+        "bytes": 713389,
+        "sha256": "0d228de6321c10c4d080df3d0f59364acf45b3c3d094ceb88e0b53510f4fce91",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/109.mp3"
+      },
+      {
+        "surah": 110,
+        "file": "qazabri-warsh-murattal-110.mp3",
+        "bytes": 462611,
+        "sha256": "0cf62df3bb185562ad18bc1e43386e8ae4fe6434a886c78f42286bb02c4e8f11",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/110.mp3"
+      },
+      {
+        "surah": 111,
+        "file": "qazabri-warsh-murattal-111.mp3",
+        "bytes": 591761,
+        "sha256": "2df8721c08cc7462de2daa1e1606aa7f1a4024d459037af1ba6a6c3e82b0ac56",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/111.mp3"
+      },
+      {
+        "surah": 112,
+        "file": "qazabri-warsh-murattal-112.mp3",
+        "bytes": 321343,
+        "sha256": "b98ec9fb8bf206c94b591a1e951b0a8e5c215442bed7fb8fff3e79c28164bff6",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/112.mp3"
+      },
+      {
+        "surah": 113,
+        "file": "qazabri-warsh-murattal-113.mp3",
+        "bytes": 399082,
+        "sha256": "3421d5fa7b91bba334bb307b34ce97e02c6e32c9f8a5e995136f714db6993f1c",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/113.mp3"
+      },
+      {
+        "surah": 114,
+        "file": "qazabri-warsh-murattal-114.mp3",
+        "bytes": 466372,
+        "sha256": "a7a7d119bc92438693d5e5c82a207ba18692b7b4536a529bad40346ca1f8838f",
+        "source": "https://cdn.mp3quran.net/audio/omar-kazabri/r1/114.mp3"
+      }
+    ],
+    "bilal-ainaoui-warsh-azraq": [
+      {
+        "surah": 1,
+        "file": "bilal-ainaoui-warsh-azraq-001.m4a",
+        "bytes": 473767,
+        "sha256": "fc95fcad0391941e013a9948b9390957227d3b5fec56adbc61a9592b5bccd493",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/001.m4a"
+      },
+      {
+        "surah": 2,
+        "file": "bilal-ainaoui-warsh-azraq-002.m4a",
+        "bytes": 68314714,
+        "sha256": "e7c501ca68b81a1109e2e6fb7cecb0e0f5177412f9d67df2d01d93c626fec58e",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/002.m4a"
+      },
+      {
+        "surah": 3,
+        "file": "bilal-ainaoui-warsh-azraq-003.m4a",
+        "bytes": 41461916,
+        "sha256": "171c9a43a2ff029a1b8249932870b9d35d93e1bf42af778b87ec82e876f00172",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/003.m4a"
+      },
+      {
+        "surah": 4,
+        "file": "bilal-ainaoui-warsh-azraq-004.m4a",
+        "bytes": 44547831,
+        "sha256": "889a123e697ff1ef23853438b3857db7dc6aa7fc473553b189af05fabdc09a99",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/004.m4a"
+      },
+      {
+        "surah": 5,
+        "file": "bilal-ainaoui-warsh-azraq-005.m4a",
+        "bytes": 33235304,
+        "sha256": "feedd6fd3be29c5c3cb351a621b7c406b903c186baae5470202c932aeb18d185",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/005.m4a"
+      },
+      {
+        "surah": 6,
+        "file": "bilal-ainaoui-warsh-azraq-006.m4a",
+        "bytes": 34853348,
+        "sha256": "69d64bc289d0d464b72cdbb9213e5691f92e7c9b269f91c6608ec8cbf0fe7a5d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/006.m4a"
+      },
+      {
+        "surah": 7,
+        "file": "bilal-ainaoui-warsh-azraq-007.m4a",
+        "bytes": 39241130,
+        "sha256": "0d4334b9fa8e9fd3681bc060ca1a4eab12237d4ea8249bbf14081a535d6ba41d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/007.m4a"
+      },
+      {
+        "surah": 8,
+        "file": "bilal-ainaoui-warsh-azraq-008.m4a",
+        "bytes": 14780313,
+        "sha256": "124598adc1ad487c9ce5b0b99ce45cd44340fba2bb17a95c0a8874dddbe91ea7",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/008.m4a"
+      },
+      {
+        "surah": 9,
+        "file": "bilal-ainaoui-warsh-azraq-009.m4a",
+        "bytes": 27306160,
+        "sha256": "0ad51f038f8fe8345737ead4ac6a40fd5e49e51d48e8d8d26d48757340bebcad",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/009.m4a"
+      },
+      {
+        "surah": 10,
+        "file": "bilal-ainaoui-warsh-azraq-010.m4a",
+        "bytes": 21679720,
+        "sha256": "bb3d78888995d584db474ff7ad41ca9e02765640fe5aa86f5f37eaca64718af4",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/010.m4a"
+      },
+      {
+        "surah": 11,
+        "file": "bilal-ainaoui-warsh-azraq-011.m4a",
+        "bytes": 21646496,
+        "sha256": "ef0af56694e6f7e9a885ac4fd4732f1e18e350f322ddf86d56752adfb1f80872",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/011.m4a"
+      },
+      {
+        "surah": 12,
+        "file": "bilal-ainaoui-warsh-azraq-012.m4a",
+        "bytes": 20770664,
+        "sha256": "c5fec3c4de12d950969f6e8dc4e42c677c31d490335eb1c53d41b82241ac15fc",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/012.m4a"
+      },
+      {
+        "surah": 13,
+        "file": "bilal-ainaoui-warsh-azraq-013.m4a",
+        "bytes": 9483524,
+        "sha256": "0eef10c4e0d3b0027d4feb0649464eb6ec76b34aee3b551fe500caf583118e5d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/013.m4a"
+      },
+      {
+        "surah": 14,
+        "file": "bilal-ainaoui-warsh-azraq-014.m4a",
+        "bytes": 9788717,
+        "sha256": "05b18f7915e3091e06259d44fc70af3466539a78b7c54f7a8bd47cbc38e441d0",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/014.m4a"
+      },
+      {
+        "surah": 15,
+        "file": "bilal-ainaoui-warsh-azraq-015.m4a",
+        "bytes": 8539607,
+        "sha256": "83511451482bd3aeacc8af0bc8ed3e0c3b38aea09129df41dd212b0bea238318",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/015.m4a"
+      },
+      {
+        "surah": 16,
+        "file": "bilal-ainaoui-warsh-azraq-016.m4a",
+        "bytes": 20555127,
+        "sha256": "7a60ad766e414d2e720139971d399a405cefd3c9bc95a436a3e2260e0acc2bc9",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/016.m4a"
+      },
+      {
+        "surah": 17,
+        "file": "bilal-ainaoui-warsh-azraq-017.m4a",
+        "bytes": 16510455,
+        "sha256": "6ed0af9ffef9945ec2e75d03547a3987fccce903d20ded679069f6af8b7af6e7",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/017.m4a"
+      },
+      {
+        "surah": 18,
+        "file": "bilal-ainaoui-warsh-azraq-018.m4a",
+        "bytes": 18091992,
+        "sha256": "b75d93355d9dadc4d25ad2297ecd6213d0b74ff068176eceb7db78e958fbf810",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/018.m4a"
+      },
+      {
+        "surah": 19,
+        "file": "bilal-ainaoui-warsh-azraq-019.m4a",
+        "bytes": 10726150,
+        "sha256": "cab1b7d65e7a77043ef451615ec0ee458001ca6260b1774b3f28b7089b391f3d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/019.m4a"
+      },
+      {
+        "surah": 20,
+        "file": "bilal-ainaoui-warsh-azraq-020.m4a",
+        "bytes": 14041111,
+        "sha256": "85f8273920d2e3e59413d09c47213e220e109ab61e83ad4478c689745f41ae8a",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/020.m4a"
+      },
+      {
+        "surah": 21,
+        "file": "bilal-ainaoui-warsh-azraq-021.m4a",
+        "bytes": 14886390,
+        "sha256": "b0c9394c2c499086097ffea7778d6f030a227e6d07c8e128335ea01f1d54476d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/021.m4a"
+      },
+      {
+        "surah": 22,
+        "file": "bilal-ainaoui-warsh-azraq-022.m4a",
+        "bytes": 13900328,
+        "sha256": "e8ca14c578a385acc78458fd57c0190ffeb890ac8b2a0c0ea9dad47253c3edc2",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/022.m4a"
+      },
+      {
+        "surah": 23,
+        "file": "bilal-ainaoui-warsh-azraq-023.m4a",
+        "bytes": 12788094,
+        "sha256": "67bf22b0a2683822c60381f377265521e7048adaa3e604a2bfc72bb5125e7e53",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/023.m4a"
+      },
+      {
+        "surah": 24,
+        "file": "bilal-ainaoui-warsh-azraq-024.m4a",
+        "bytes": 17209690,
+        "sha256": "2d50e8d7ae548e05f4aedb0241b804cc0eb640310d77d4848c89451ccccc3812",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/024.m4a"
+      },
+      {
+        "surah": 25,
+        "file": "bilal-ainaoui-warsh-azraq-025.m4a",
+        "bytes": 9153598,
+        "sha256": "010d6a59c922f3e25e153d95bd17921a70eb7f0119b6e5efdaf8ff1de73403f1",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/025.m4a"
+      },
+      {
+        "surah": 26,
+        "file": "bilal-ainaoui-warsh-azraq-026.m4a",
+        "bytes": 16916431,
+        "sha256": "a0a999e4a62bddb0b0cd4f6e830032537c8d6ec927fe9e7482b8e8d0d16928cc",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/026.m4a"
+      },
+      {
+        "surah": 27,
+        "file": "bilal-ainaoui-warsh-azraq-027.m4a",
+        "bytes": 14213616,
+        "sha256": "9d44387ab7b198bb3431b75b5d54dc6010cf45234234e6e4caff8921214af297",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/027.m4a"
+      },
+      {
+        "surah": 28,
+        "file": "bilal-ainaoui-warsh-azraq-028.m4a",
+        "bytes": 16792976,
+        "sha256": "4ba56fc9780b881dc59272e704fd422413fea6f6eb070aa5cdfa929eb9b64818",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/028.m4a"
+      },
+      {
+        "surah": 29,
+        "file": "bilal-ainaoui-warsh-azraq-029.m4a",
+        "bytes": 11840556,
+        "sha256": "80b69d671d6326e849cee5e087d501f28c6cd039cc45d3430ed1a20c68371e76",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/029.m4a"
+      },
+      {
+        "surah": 30,
+        "file": "bilal-ainaoui-warsh-azraq-030.m4a",
+        "bytes": 9531126,
+        "sha256": "966abd58cbc251172076b0e233c2251aaa9ca30de4ea586f6a2610d6bf0eadbc",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/030.m4a"
+      },
+      {
+        "surah": 31,
+        "file": "bilal-ainaoui-warsh-azraq-031.m4a",
+        "bytes": 5972131,
+        "sha256": "58d1bbfcd4558f4167d95ffe23b1ba465147af272251785be7a656e08fde2d6c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/031.m4a"
+      },
+      {
+        "surah": 32,
+        "file": "bilal-ainaoui-warsh-azraq-032.m4a",
+        "bytes": 4799135,
+        "sha256": "5c8b58d6ad5c5be906da39691211edb985800e97b793e1a983d56fa460de7baa",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/032.m4a"
+      },
+      {
+        "surah": 33,
+        "file": "bilal-ainaoui-warsh-azraq-033.m4a",
+        "bytes": 15780072,
+        "sha256": "5c0e6a16cf655c8f4da1aa3ad15b7c218d76924e47cdc53bbd8b4a97400c801c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/033.m4a"
+      },
+      {
+        "surah": 34,
+        "file": "bilal-ainaoui-warsh-azraq-034.m4a",
+        "bytes": 9948111,
+        "sha256": "2d35ef187b58c5feffac692b87078d1e3d038069e69a71a4b27930e25a7af0ff",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/034.m4a"
+      },
+      {
+        "surah": 35,
+        "file": "bilal-ainaoui-warsh-azraq-035.m4a",
+        "bytes": 9147778,
+        "sha256": "d5e25c93d0ea795e9380c4ce59689d19b908e5977beb7fbccb31e439eda04846",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/035.m4a"
+      },
+      {
+        "surah": 36,
+        "file": "bilal-ainaoui-warsh-azraq-036.m4a",
+        "bytes": 8759697,
+        "sha256": "567ffd4ffb249785b6a58cadb72969717417b32dc60f45de9aed0d0de6725308",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/036.m4a"
+      },
+      {
+        "surah": 37,
+        "file": "bilal-ainaoui-warsh-azraq-037.m4a",
+        "bytes": 11696364,
+        "sha256": "6cf7782d6dbdb827de147a54a55d02333ab5372a098bcf189936482fd40f7a51",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/037.m4a"
+      },
+      {
+        "surah": 38,
+        "file": "bilal-ainaoui-warsh-azraq-038.m4a",
+        "bytes": 9002678,
+        "sha256": "2e25682039d3ee381997a8c7b5a544fbe4038fc501268267e2ed15dbc80f5c14",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/038.m4a"
+      },
+      {
+        "surah": 39,
+        "file": "bilal-ainaoui-warsh-azraq-039.m4a",
+        "bytes": 13205495,
+        "sha256": "eb3ad14e26f302019bbe3b9a85c564127d32b2a930b4de82785488d480b92c01",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/039.m4a"
+      },
+      {
+        "surah": 40,
+        "file": "bilal-ainaoui-warsh-azraq-040.m4a",
+        "bytes": 14278148,
+        "sha256": "f2c4493684c6db79c84cd4565956ed8712eb900d2d467ebe93d10a9fb198b17c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/040.m4a"
+      },
+      {
+        "surah": 41,
+        "file": "bilal-ainaoui-warsh-azraq-041.m4a",
+        "bytes": 9683461,
+        "sha256": "de079aae8599cf5d8e2e394bf2eefcd615bec07950de24bd7431c7e28fee0eef",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/041.m4a"
+      },
+      {
+        "surah": 42,
+        "file": "bilal-ainaoui-warsh-azraq-042.m4a",
+        "bytes": 9546886,
+        "sha256": "4e56a2aa696f7f5f2ae783636ed082e9592f097b524431c1bf433905dc278075",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/042.m4a"
+      },
+      {
+        "surah": 43,
+        "file": "bilal-ainaoui-warsh-azraq-043.m4a",
+        "bytes": 11300772,
+        "sha256": "79dd603ef75572f967083b4c5be340ba8eae7985c5bc6d3e3e696a00e0ca1652",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/043.m4a"
+      },
+      {
+        "surah": 44,
+        "file": "bilal-ainaoui-warsh-azraq-044.m4a",
+        "bytes": 4602415,
+        "sha256": "ad48bf0179274795303d4b5727a61df5484ff0e05cece50dae360ecb6ed4dc7d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/044.m4a"
+      },
+      {
+        "surah": 45,
+        "file": "bilal-ainaoui-warsh-azraq-045.m4a",
+        "bytes": 5810490,
+        "sha256": "e172409403e32686b23fb748f1c5bebaf91bcb0b399bf9544cb9eb717f78521e",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/045.m4a"
+      },
+      {
+        "surah": 46,
+        "file": "bilal-ainaoui-warsh-azraq-046.m4a",
+        "bytes": 7289400,
+        "sha256": "8784be6418b8d3ff379654a9266e749c56f634f3eafd49011540ff340faab1a6",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/046.m4a"
+      },
+      {
+        "surah": 47,
+        "file": "bilal-ainaoui-warsh-azraq-047.m4a",
+        "bytes": 6070522,
+        "sha256": "41e8667aac761e4fdba0508784e1b9db5a29b35aed8177ba31dd8c63787a7280",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/047.m4a"
+      },
+      {
+        "surah": 48,
+        "file": "bilal-ainaoui-warsh-azraq-048.m4a",
+        "bytes": 6101750,
+        "sha256": "985a5cc0778ce5a68598c2f1d55b907dfd88548f2104d3a611dc418da563834f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/048.m4a"
+      },
+      {
+        "surah": 49,
+        "file": "bilal-ainaoui-warsh-azraq-049.m4a",
+        "bytes": 4343545,
+        "sha256": "39b32a548abeb2be44c438fbf0c529c1e885299693c713c0ceba6c293bbc6a2e",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/049.m4a"
+      },
+      {
+        "surah": 50,
+        "file": "bilal-ainaoui-warsh-azraq-050.m4a",
+        "bytes": 4649072,
+        "sha256": "ba085c5ded287cf51eb1f7f29b69ff63510e6addc1ac94b9b44b1ba97020ebd5",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/050.m4a"
+      },
+      {
+        "surah": 51,
+        "file": "bilal-ainaoui-warsh-azraq-051.m4a",
+        "bytes": 4878211,
+        "sha256": "66025155956da18731a2aeefee6a5df67bdc6cf5c37389c7dabcb4e58627888f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/051.m4a"
+      },
+      {
+        "surah": 52,
+        "file": "bilal-ainaoui-warsh-azraq-052.m4a",
+        "bytes": 4052482,
+        "sha256": "3f027f64cceaffb0f56ccdb6a8e042eeae1c9eb4472bc73fde1d0aaa69e0e0b4",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/052.m4a"
+      },
+      {
+        "surah": 53,
+        "file": "bilal-ainaoui-warsh-azraq-053.m4a",
+        "bytes": 3951179,
+        "sha256": "6e21995e5e15ca96546428f2c9bc39952f66de8eefab8e3b52da3650c7c3e36f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/053.m4a"
+      },
+      {
+        "surah": 54,
+        "file": "bilal-ainaoui-warsh-azraq-054.m4a",
+        "bytes": 3878723,
+        "sha256": "f5613adaa1c2ffddcc0812474cff677237c7af61844ae4e98adcf93efbc721d0",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/054.m4a"
+      },
+      {
+        "surah": 55,
+        "file": "bilal-ainaoui-warsh-azraq-055.m4a",
+        "bytes": 5639644,
+        "sha256": "600a108d3934eab702cf9062717c4bb90400ad32d86f8f04d1be07f0e059884e",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/055.m4a"
+      },
+      {
+        "surah": 56,
+        "file": "bilal-ainaoui-warsh-azraq-056.m4a",
+        "bytes": 5873289,
+        "sha256": "1bf8e057f3aebc065b70159ab83112778e7dd345aad3f50b29bfa3af4cc385a6",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/056.m4a"
+      },
+      {
+        "surah": 57,
+        "file": "bilal-ainaoui-warsh-azraq-057.m4a",
+        "bytes": 6718882,
+        "sha256": "4a26e3bd820434542c8cec3766d439b852be8afaf86edc467b8cfe64dde63003",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/057.m4a"
+      },
+      {
+        "surah": 58,
+        "file": "bilal-ainaoui-warsh-azraq-058.m4a",
+        "bytes": 5717058,
+        "sha256": "dc85742aae83d19f7f1548dde7d327d78752963871d78399a1d59739b16d99e8",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/058.m4a"
+      },
+      {
+        "surah": 59,
+        "file": "bilal-ainaoui-warsh-azraq-059.m4a",
+        "bytes": 5383044,
+        "sha256": "3df4afaa67a8f9b09740a8c30fe4fca0e8d9743d2deef8a1823719c5323dab4d",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/059.m4a"
+      },
+      {
+        "surah": 60,
+        "file": "bilal-ainaoui-warsh-azraq-060.m4a",
+        "bytes": 4752258,
+        "sha256": "037aada5431eb17a17c0faa278eae22dc2fa098257e039823c72603e3777b570",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/060.m4a"
+      },
+      {
+        "surah": 61,
+        "file": "bilal-ainaoui-warsh-azraq-061.m4a",
+        "bytes": 3029348,
+        "sha256": "de2d6888d67e6e3192f52265752a7c6c0edc1e641f721b80a203b1eaca9afa1c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/061.m4a"
+      },
+      {
+        "surah": 62,
+        "file": "bilal-ainaoui-warsh-azraq-062.m4a",
+        "bytes": 2233126,
+        "sha256": "386011dc9c17263629a9ea9fca9dd551cac2afc69aa79ec92ddb36af2593535f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/062.m4a"
+      },
+      {
+        "surah": 63,
+        "file": "bilal-ainaoui-warsh-azraq-063.m4a",
+        "bytes": 2541581,
+        "sha256": "df60a61b9729d95863c8ee1a893ee24d57defb92033842fc2e8709eb62a6f5b5",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/063.m4a"
+      },
+      {
+        "surah": 64,
+        "file": "bilal-ainaoui-warsh-azraq-064.m4a",
+        "bytes": 3109565,
+        "sha256": "3dcceda259f1ce2c1b431a278d8ea9bd568b9c2df87aa9c535025375a54269db",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/064.m4a"
+      },
+      {
+        "surah": 65,
+        "file": "bilal-ainaoui-warsh-azraq-065.m4a",
+        "bytes": 3439187,
+        "sha256": "1f4b332d0aed4257fa2059ad62033c4506baef3f04dc12afd15f56c7566a7255",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/065.m4a"
+      },
+      {
+        "surah": 66,
+        "file": "bilal-ainaoui-warsh-azraq-066.m4a",
+        "bytes": 3358564,
+        "sha256": "358bf03c0d6a27fd193723dfecb4ddbcfc01bc49cf13522cc5f6043df1e542bc",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/066.m4a"
+      },
+      {
+        "surah": 67,
+        "file": "bilal-ainaoui-warsh-azraq-067.m4a",
+        "bytes": 4211817,
+        "sha256": "bfea44cb05d6329ff4e551f1f4f8ca0da7f7316898905c5a1940e3051465b6a5",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/067.m4a"
+      },
+      {
+        "surah": 68,
+        "file": "bilal-ainaoui-warsh-azraq-068.m4a",
+        "bytes": 3856044,
+        "sha256": "76432ebe32b8c79aee9f9b0e276299ec2e23f9ccd4c5705f0cc4468031738088",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/068.m4a"
+      },
+      {
+        "surah": 69,
+        "file": "bilal-ainaoui-warsh-azraq-069.m4a",
+        "bytes": 3180935,
+        "sha256": "1930348d39e36b3fd06b08f443e6efc1c51e69ef5475ec5fb1ba83b3c938c688",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/069.m4a"
+      },
+      {
+        "surah": 70,
+        "file": "bilal-ainaoui-warsh-azraq-070.m4a",
+        "bytes": 2904245,
+        "sha256": "7a3ecdbd31e68f4e74509dffe931ffd035cddd217a0adc894143c3b29b6b3857",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/070.m4a"
+      },
+      {
+        "surah": 71,
+        "file": "bilal-ainaoui-warsh-azraq-071.m4a",
+        "bytes": 2789450,
+        "sha256": "47cb30a023d0aa1445879858b121ec3a9bf6f425a4722e675fb2a6deb1bdb4ca",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/071.m4a"
+      },
+      {
+        "surah": 72,
+        "file": "bilal-ainaoui-warsh-azraq-072.m4a",
+        "bytes": 3320921,
+        "sha256": "789bd93687e67da004127db87f14ad97dbfe18e73b53271bfb150becaf36c7a4",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/072.m4a"
+      },
+      {
+        "surah": 73,
+        "file": "bilal-ainaoui-warsh-azraq-073.m4a",
+        "bytes": 2292438,
+        "sha256": "313da579b99e0b25de9b92c99d79dabd5d6140f4e9653cd7cf49cb2322250f16",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/073.m4a"
+      },
+      {
+        "surah": 74,
+        "file": "bilal-ainaoui-warsh-azraq-074.m4a",
+        "bytes": 2958848,
+        "sha256": "bb548b607e477445e744a62beb633399eceb27e3a750f01921688962628b7719",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/074.m4a"
+      },
+      {
+        "surah": 75,
+        "file": "bilal-ainaoui-warsh-azraq-075.m4a",
+        "bytes": 1845630,
+        "sha256": "7c9db16561a88dc412e670f77215872b3a0b1eaf4ed8a22a5681760b29f8c680",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/075.m4a"
+      },
+      {
+        "surah": 76,
+        "file": "bilal-ainaoui-warsh-azraq-076.m4a",
+        "bytes": 3168012,
+        "sha256": "a6d9c7d871086b1a5e462e745a8cb3f19dc52e692cf90032e38f1b49c7186ff2",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/076.m4a"
+      },
+      {
+        "surah": 77,
+        "file": "bilal-ainaoui-warsh-azraq-077.m4a",
+        "bytes": 2610886,
+        "sha256": "376d4f8783c7fa7502b4e8a22e14edbbe1f49446141490730c56e9a3a719b053",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/077.m4a"
+      },
+      {
+        "surah": 78,
+        "file": "bilal-ainaoui-warsh-azraq-078.m4a",
+        "bytes": 2163153,
+        "sha256": "5f22739d72fb15479d2f89ec4394b9e03e92d9645fbcdbc7b6543a44fac7c40e",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/078.m4a"
+      },
+      {
+        "surah": 79,
+        "file": "bilal-ainaoui-warsh-azraq-079.m4a",
+        "bytes": 2000104,
+        "sha256": "74ad0fb25a945f2aa44018356854bb5f2f1a1a2483b304a4c9d8790e07b59e13",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/079.m4a"
+      },
+      {
+        "surah": 80,
+        "file": "bilal-ainaoui-warsh-azraq-080.m4a",
+        "bytes": 1715925,
+        "sha256": "2b436a20dd0f2bfd1c5cd88c6a1fa04c555aa9158e74445c1e2d3e6d05bc6757",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/080.m4a"
+      },
+      {
+        "surah": 81,
+        "file": "bilal-ainaoui-warsh-azraq-081.m4a",
+        "bytes": 1287238,
+        "sha256": "2e17f9a1d79f2cc9d13716237f3ba78fb4d2d6cc72f0df782957d6b8a5fc0412",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/081.m4a"
+      },
+      {
+        "surah": 82,
+        "file": "bilal-ainaoui-warsh-azraq-082.m4a",
+        "bytes": 1026211,
+        "sha256": "c5671cdcce99a62c6209a1c33a069ac1511c8deb4250cb611696368480965e8f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/082.m4a"
+      },
+      {
+        "surah": 83,
+        "file": "bilal-ainaoui-warsh-azraq-083.m4a",
+        "bytes": 2257622,
+        "sha256": "2180d13297da624d8021706dc83291b56f661d1a32a324e68fdf4bda95f25c5b",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/083.m4a"
+      },
+      {
+        "surah": 84,
+        "file": "bilal-ainaoui-warsh-azraq-084.m4a",
+        "bytes": 1245062,
+        "sha256": "9710312e11f8e8eecd537f535efb4cdbe41f79c600c09133a9853b583d0c3037",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/084.m4a"
+      },
+      {
+        "surah": 85,
+        "file": "bilal-ainaoui-warsh-azraq-085.m4a",
+        "bytes": 1307441,
+        "sha256": "f09f333b25214b04963e80fd871f89df382e6cf06e2821323acc1c2bd1ee8869",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/085.m4a"
+      },
+      {
+        "surah": 86,
+        "file": "bilal-ainaoui-warsh-azraq-086.m4a",
+        "bytes": 735189,
+        "sha256": "6a9a3b5cecc5234aa16f43c33b3fca8d7c2a286b82e7cac2260554ecc94418d2",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/086.m4a"
+      },
+      {
+        "surah": 87,
+        "file": "bilal-ainaoui-warsh-azraq-087.m4a",
+        "bytes": 824616,
+        "sha256": "0c57d1a998d385f600ecd26d22a062a9aceafdd916884d14a0045d92dded572e",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/087.m4a"
+      },
+      {
+        "surah": 88,
+        "file": "bilal-ainaoui-warsh-azraq-088.m4a",
+        "bytes": 1076692,
+        "sha256": "269ab330c9a38af385b69d5dfb09fce4cd61ee60c513bc47b8657246a4ddf093",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/088.m4a"
+      },
+      {
+        "surah": 89,
+        "file": "bilal-ainaoui-warsh-azraq-089.m4a",
+        "bytes": 1527975,
+        "sha256": "d18ec79aca2f5a33ecce9f8a4cce0f35736003d55becf1766c72e1070c46bde1",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/089.m4a"
+      },
+      {
+        "surah": 90,
+        "file": "bilal-ainaoui-warsh-azraq-090.m4a",
+        "bytes": 900370,
+        "sha256": "defc1772b9e0bb379e2df22a86eac0ec1297dcee5bc9432d7c0c686f50bcff2a",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/090.m4a"
+      },
+      {
+        "surah": 91,
+        "file": "bilal-ainaoui-warsh-azraq-091.m4a",
+        "bytes": 626741,
+        "sha256": "a2dac62e49f7167aa10e2e3e0783f5428b453abcae3755bf92f2c17e4b56457a",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/091.m4a"
+      },
+      {
+        "surah": 92,
+        "file": "bilal-ainaoui-warsh-azraq-092.m4a",
+        "bytes": 843410,
+        "sha256": "f2db3f4f7a0a1ba775d84b8ef4cd14bcf70f2c9ba03e6bf1e47f2ec8a017b5fb",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/092.m4a"
+      },
+      {
+        "surah": 93,
+        "file": "bilal-ainaoui-warsh-azraq-093.m4a",
+        "bytes": 477569,
+        "sha256": "b2d20f72da3ecff7899741fed0a5cf2c63db0256538c2a6a836db9ee5498662f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/093.m4a"
+      },
+      {
+        "surah": 94,
+        "file": "bilal-ainaoui-warsh-azraq-094.m4a",
+        "bytes": 342255,
+        "sha256": "78899c96ca1008b141cdcb74a5fd566a4f30b455868e77160356501be83a11ea",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/094.m4a"
+      },
+      {
+        "surah": 95,
+        "file": "bilal-ainaoui-warsh-azraq-095.m4a",
+        "bytes": 450103,
+        "sha256": "cea36be4fe4d291331cefdebf2bca896ffaf98019a60925cd8846a19cddb0abd",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/095.m4a"
+      },
+      {
+        "surah": 96,
+        "file": "bilal-ainaoui-warsh-azraq-096.m4a",
+        "bytes": 748382,
+        "sha256": "9022d31c419545a3fd717bbc6eb8dc4e12b266aaf9b3605566c0e5a2fc22538c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/096.m4a"
+      },
+      {
+        "surah": 97,
+        "file": "bilal-ainaoui-warsh-azraq-097.m4a",
+        "bytes": 382541,
+        "sha256": "9535f92ee4413f544bb30cf5b998fa4f4bd79292b4ce55cff28432b265c04ebb",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/097.m4a"
+      },
+      {
+        "surah": 98,
+        "file": "bilal-ainaoui-warsh-azraq-098.m4a",
+        "bytes": 1136752,
+        "sha256": "1ca7e82a5bcddbc40cca93c57fc53735fb6d65ac04aac304c0a4b17ea62edd67",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/098.m4a"
+      },
+      {
+        "surah": 99,
+        "file": "bilal-ainaoui-warsh-azraq-099.m4a",
+        "bytes": 484001,
+        "sha256": "031e699cac549830133ae6ce1f73afe3af4375eab43faf44c13e4e07a2f6ecb1",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/099.m4a"
+      },
+      {
+        "surah": 100,
+        "file": "bilal-ainaoui-warsh-azraq-100.m4a",
+        "bytes": 546845,
+        "sha256": "0e327a1ecb2cb7b940a9754addb9c9336d8d9e2731ccdf9dca73184b0a44b14f",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/100.m4a"
+      },
+      {
+        "surah": 101,
+        "file": "bilal-ainaoui-warsh-azraq-101.m4a",
+        "bytes": 542803,
+        "sha256": "eec2c4098800fa8fd4ca906b498318bae0b5d030497467d5b202e8c20f03d1af",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/101.m4a"
+      },
+      {
+        "surah": 102,
+        "file": "bilal-ainaoui-warsh-azraq-102.m4a",
+        "bytes": 520074,
+        "sha256": "4a7a925f4dbe025d0cc9e28dd16c91bda599e75e4b07bd5ebfb0d4d55519e283",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/102.m4a"
+      },
+      {
+        "surah": 103,
+        "file": "bilal-ainaoui-warsh-azraq-103.m4a",
+        "bytes": 217556,
+        "sha256": "121b4b6b94a996aa06b5bb70e7dadc88b7fe629c903af52f4d75e1ad35db5c31",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/103.m4a"
+      },
+      {
+        "surah": 104,
+        "file": "bilal-ainaoui-warsh-azraq-104.m4a",
+        "bytes": 449181,
+        "sha256": "bd8eb7d63fcac2ffde33eddc9be26ab665fe3e59905819e4f970ab33e3d5cb11",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/104.m4a"
+      },
+      {
+        "surah": 105,
+        "file": "bilal-ainaoui-warsh-azraq-105.m4a",
+        "bytes": 341450,
+        "sha256": "c17b7c85e57e1c444446e9e8e103e7ca9eb39fd379d9d16b5a630c6c2d960532",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/105.m4a"
+      },
+      {
+        "surah": 106,
+        "file": "bilal-ainaoui-warsh-azraq-106.m4a",
+        "bytes": 327618,
+        "sha256": "1f06219b5ca4ec69520c7564f892141290211f538c62e2e9f8093f723fecde21",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/106.m4a"
+      },
+      {
+        "surah": 107,
+        "file": "bilal-ainaoui-warsh-azraq-107.m4a",
+        "bytes": 401081,
+        "sha256": "f30c16fd5fea7ddd5757b01aed7f9fb91c952f5399589a9c5edb9ac518ff4e71",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/107.m4a"
+      },
+      {
+        "surah": 108,
+        "file": "bilal-ainaoui-warsh-azraq-108.m4a",
+        "bytes": 203116,
+        "sha256": "e802ff365bc662e273eb780304ddebb979aa703adde068b94d37c3ba38feeb8c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/108.m4a"
+      },
+      {
+        "surah": 109,
+        "file": "bilal-ainaoui-warsh-azraq-109.m4a",
+        "bytes": 432477,
+        "sha256": "42e4a3e0ff7878a74f8ae3230ec0a01d45ebca71bd1aecc2691ad6f39a8055e7",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/109.m4a"
+      },
+      {
+        "surah": 110,
+        "file": "bilal-ainaoui-warsh-azraq-110.m4a",
+        "bytes": 293608,
+        "sha256": "46f29cdcab37e9eba4d3cfef737f1b8d22fba4eb44295e3521eee9a26396717c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/110.m4a"
+      },
+      {
+        "surah": 111,
+        "file": "bilal-ainaoui-warsh-azraq-111.m4a",
+        "bytes": 306995,
+        "sha256": "6aadf5467b30d0d21bfbe8d713a7287a2fad06ef310c0946090807d3d9964e90",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/111.m4a"
+      },
+      {
+        "surah": 112,
+        "file": "bilal-ainaoui-warsh-azraq-112.m4a",
+        "bytes": 166768,
+        "sha256": "0b743dd120e2e6be0ff511cfe7383b765d9c205fbf2dcc87b80df798644bfa2c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/112.m4a"
+      },
+      {
+        "surah": 113,
+        "file": "bilal-ainaoui-warsh-azraq-113.m4a",
+        "bytes": 255619,
+        "sha256": "98e18497e896fb35f625c2944fdccd0d0357e31eac61ead77eb3d4bd44ba870c",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/113.m4a"
+      },
+      {
+        "surah": 114,
+        "file": "bilal-ainaoui-warsh-azraq-114.m4a",
+        "bytes": 357976,
+        "sha256": "9c4b7edbf2a026a98198d819e917605dbb5668fc4009f8fcbc1fcc54665806a9",
+        "source": "asset:///assets/quran/audio/bilal-full-v1/114.m4a"
+      }
+    ]
+  },
+  "reminders": [
+    {
+      "file": "adhkar_s_01.wav",
+      "bytes": 109610,
+      "sha256": "bb83c0af27fac2e042689d915e194e50f0d1b00dd89894d4926df5fdff88849b"
+    },
+    {
+      "file": "adhkar_s_02.wav",
+      "bytes": 65548,
+      "sha256": "7889410dfa00f93c8d68896d489fa932aa5e98c493b63686776cb11149d1fdbb"
+    },
+    {
+      "file": "adhkar_s_03.wav",
+      "bytes": 76152,
+      "sha256": "f3b1dfb8cb99d5d72d2e3a2c4edd2896554f9c58922ef53ca208b54c82c46e9e"
+    },
+    {
+      "file": "adhkar_s_04.wav",
+      "bytes": 166958,
+      "sha256": "c57fecd4938199ddf37ee09e7a367ed739164d65e3da700a584226bdcaecf8d6"
+    },
+    {
+      "file": "adhkar_s_05.wav",
+      "bytes": 470586,
+      "sha256": "985d09295c7bba0fa79490011320f0bb26472525992ec25c2cad1820641df05f"
+    },
+    {
+      "file": "adhkar_s_06.wav",
+      "bytes": 471248,
+      "sha256": "a1a388509d988f7ad6c28a6c2b725bdac2566c3019d4d1fba00b0ec81d1c38dd"
+    },
+    {
+      "file": "adhkar_s_07.wav",
+      "bytes": 195182,
+      "sha256": "ee018e9629959dd3035468ed575efb3d76b0df8d79710fca4995132fc89cd927"
+    },
+    {
+      "file": "adhkar_s_08.wav",
+      "bytes": 251364,
+      "sha256": "aa31532244ad2372851ad008a243bb3ada356331648cb7e3cfa435a276573123"
+    },
+    {
+      "file": "adhkar_s_09.wav",
+      "bytes": 337210,
+      "sha256": "b1b5dae5489719f5520e2db0b897b54820a635ecfd4441b0a9283fb87bd717b2"
+    },
+    {
+      "file": "adhkar_s_10.wav",
+      "bytes": 303694,
+      "sha256": "23176e90e05bf38c4509ca89d8ff4a39a09f3545bedea42c6a5d5f09527678a9"
+    },
+    {
+      "file": "adhkar_s_11.wav",
+      "bytes": 286010,
+      "sha256": "80fadfd378b2f57634e55350533e8a9ef581f3a92db937a6a6218c0eecb2e052"
+    },
+    {
+      "file": "adhkar_s_12.wav",
+      "bytes": 249408,
+      "sha256": "54d702c2e750b129fce1233e7c807b61b04f745f2b51066a70868703c99a25d7"
+    },
+    {
+      "file": "adhkar_s_13.wav",
+      "bytes": 291390,
+      "sha256": "30c33c6ce096afdab8f306dec25997253d9789cb739cc0716c82fae5dcb6e478"
+    },
+    {
+      "file": "adhkar_s_14.wav",
+      "bytes": 505628,
+      "sha256": "8cb0f7db7ce3d27ec1ae3e0d2fb76eb7c194bb890688d2518c4e2c7e5be80c77"
+    },
+    {
+      "file": "adhkar_s_15.wav",
+      "bytes": 407486,
+      "sha256": "6e73e46d2afebe2d96c5500645cbb4d297f2beebc14b4087e53328e083c121e3"
+    },
+    {
+      "file": "adhkar_s_16.wav",
+      "bytes": 819618,
+      "sha256": "9f0a2f54a52ceee9843d60a3b10344bb2b5f02d4268349dea31d06e889856778"
+    },
+    {
+      "file": "adhkar_s_17.wav",
+      "bytes": 553254,
+      "sha256": "9af6461c91789d9de85ce966e49be4d4cc5ec9e4232d74131dd1dbbb3f1356bb"
+    },
+    {
+      "file": "adhkar_s_18.wav",
+      "bytes": 131660,
+      "sha256": "0667f8a95f3534300d95f6bd79b426949e96688a5c1879e45345e17bfbe77bce"
+    },
+    {
+      "file": "adhkar_s_19.wav",
+      "bytes": 372454,
+      "sha256": "c6205070beb3f4f3a9fb7b1873601bbdb0adae5bbbd639505123f16e42cd6bd4"
+    },
+    {
+      "file": "adhkar_s_20.wav",
+      "bytes": 601686,
+      "sha256": "6ee120b4ae8f90346b4398ad9fe9b57a75799983c02e7f8c9d33c8554c83c0dc"
+    },
+    {
+      "file": "adhkar_s_21.wav",
+      "bytes": 428476,
+      "sha256": "12b2b1ea260b60335f365f6f6a7b7af68d2fb10c4d1ef81b09ef240a8fbc7929"
+    },
+    {
+      "file": "adhkar_s_22.wav",
+      "bytes": 607958,
+      "sha256": "0eb9f748b3aa58bd98b55a4523b9044551d89bd0cbd98de7b6211d5dc68d785f"
+    },
+    {
+      "file": "adhkar_s_23.wav",
+      "bytes": 443906,
+      "sha256": "ab631324f4ebb79747e59b11e8982c3720ad2ca54e0a56d76aea03b6092f1b31"
+    },
+    {
+      "file": "adhkar_s_24.wav",
+      "bytes": 422658,
+      "sha256": "f582869d5b2d13c0a66daf259ef511baa63a7b09c36c6107420c48f1bcfb79db"
+    },
+    {
+      "file": "adhkar_s_25.wav",
+      "bytes": 342476,
+      "sha256": "8fbf6915fd98b02b713dce848b497ab9603a8515f52f2ebf4e0ffd1971a6d5fa"
+    },
+    {
+      "file": "adhkar_s_26.wav",
+      "bytes": 678544,
+      "sha256": "92de45bcfede86f32d37e21e03831b2b45b8370d334bec32ead04dfe437d557e"
+    },
+    {
+      "file": "adhkar_s_27.wav",
+      "bytes": 966076,
+      "sha256": "fffd14c3f8dc062fb7469c7f07293826d60393219a4194c7921d1e653860a5e4"
+    },
+    {
+      "file": "adhkar_s_28.wav",
+      "bytes": 779974,
+      "sha256": "340fbff832068e69dfc8de1ab4b5ed551df035df823875d2d5b3519057f44222"
+    },
+    {
+      "file": "adhkar_s_29.wav",
+      "bytes": 908746,
+      "sha256": "e351287caca1cc7a142c765341361b422cb78d59ce98b5917632812421cd4df2"
+    },
+    {
+      "file": "adhkar_s_30.wav",
+      "bytes": 527678,
+      "sha256": "0e85a5ebf5d5bab2d449dbf14012b284eb7679be390c2f1c58bec459c91ead49"
+    },
+    {
+      "file": "adhkar_s_31.wav",
+      "bytes": 428116,
+      "sha256": "dbd6e1d9001a1c70137706bd99d557b35df17874815fa1e28355076c880edf45"
+    },
+    {
+      "file": "adhkar_s_32.wav",
+      "bytes": 140478,
+      "sha256": "6521fbf618c63ace5bd4f118ab442ebf6d7deda95018a39cfd123f15956582bf"
+    },
+    {
+      "file": "adhkar_s_33.wav",
+      "bytes": 106982,
+      "sha256": "5fea6cc0d6d2ecde3f861413d623c320da0f2ea396f135720baf9b10b2ec29e8"
+    },
+    {
+      "file": "adhkar_s_34.wav",
+      "bytes": 86736,
+      "sha256": "dbd10bfbaa8b27f55ab15873251259132f7ad48a3aa4e8f3f49e42551a502c0d"
+    },
+    {
+      "file": "adhkar_s_35.wav",
+      "bytes": 155532,
+      "sha256": "3a2c27f79a4f8f08f5370e5e621011326b872cfa256d75949ad5babb4f48da3b"
+    },
+    {
+      "file": "adhkar_s_36.wav",
+      "bytes": 166556,
+      "sha256": "b16ed42718aafabfd429653e0b3702b960940811dc0cd35b7f75fe19a2703202"
+    },
+    {
+      "file": "adhkar_s_37.wav",
+      "bytes": 113196,
+      "sha256": "a341f8229891b6b3fb24e275e76f0af4bac94a20305e5eb494decc0c093bb131"
+    },
+    {
+      "file": "adhkar_s_38.wav",
+      "bytes": 112314,
+      "sha256": "280ec6b3fdd23af3cca24a022037edd7c07edc1b17612245b22d4d03e41092de"
+    },
+    {
+      "file": "adhkar_s_39.wav",
+      "bytes": 135246,
+      "sha256": "2f59d5cf1ce1b293057c6b082c0194dfc2f04cc2d1b7e3ff5dc742f305f2caca"
+    },
+    {
+      "file": "adhkar_s_40.wav",
+      "bytes": 224328,
+      "sha256": "cf5d72536ef5a543c73272a01c62e5c30e730360991f5a861008b55c6da5a560"
+    },
+    {
+      "file": "adhkar_s_41.wav",
+      "bytes": 211058,
+      "sha256": "d2e55d8f05d4cb6e994fedbcf5d2f1257d2c569564bc34705b8d247f92856be4"
+    },
+    {
+      "file": "adhkar_s_42.wav",
+      "bytes": 297534,
+      "sha256": "3c0cb619a431b3754584b3ab2bd08178c99127a50ef4b5647cc48deb5d80eb6c"
+    },
+    {
+      "file": "adhkar_s_43.wav",
+      "bytes": 165640,
+      "sha256": "51f6f3822bf67daedbba454291ae1848d2b4f33661c157d4c8d060c124d3138e"
+    },
+    {
+      "file": "adhkar_s_44.wav",
+      "bytes": 398950,
+      "sha256": "f579b31e40ba03c496bae18e91be3b178aee359fda71dc615dd3d7cb6cd067b0"
+    },
+    {
+      "file": "adhkar_s_45.wav",
+      "bytes": 254302,
+      "sha256": "5d27a4788ffaab15a110aa56db10187673bb470952234cc206e41f407878f328"
+    },
+    {
+      "file": "adhkar_s_46.wav",
+      "bytes": 283814,
+      "sha256": "80c13d25534908c7016af4478ccc761a6b1c238074bbbbde10d1b358ab4c3b6f"
+    },
+    {
+      "file": "adhkar_s_47.wav",
+      "bytes": 232246,
+      "sha256": "a2acbe4e9fa7f3b0b0e923bb54752bb011b0b5270182e8605e596ec55a487d1b"
+    },
+    {
+      "file": "adhkar_s_48.wav",
+      "bytes": 154366,
+      "sha256": "84b3eb38164513fbb42762fb6168f4deaa94bbfd6742b94b4241523407aa1985"
+    },
+    {
+      "file": "adhkar_s_49.wav",
+      "bytes": 226032,
+      "sha256": "74ce9eae69e5f72956b3e822d169fafe4f9e219476b2e42448c2b5e7b3e4d9a7"
+    },
+    {
+      "file": "adhkar_s_50.wav",
+      "bytes": 215448,
+      "sha256": "d03e2d43518cae4ff76b1f66fb4ec58c69ef8afcde63b0511e33b02cdffd42ed"
+    }
+  ]
+}

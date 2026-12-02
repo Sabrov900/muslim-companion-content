@@ -1,0 +1,21 @@
+name: Prepare compact recordings
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        reciter: [husary-warsh-murattal, yassin-warsh-murattal, kouchi-warsh-murattal, qazabri-warsh-murattal, bilal-ainaoui-warsh-azraq]
+    steps:
+      - run: git clone --depth 1 https://github.com/Sabrov900/muslim-companion-content.git content
+      - run: command -v ffmpeg || (sudo timeout 180 apt-get update -qq && sudo timeout 180 apt-get install -y ffmpeg)
+      - run: python3 -m venv .venv && .venv/bin/pip install numpy
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RECITER: ${{ matrix.reciter }}
+        run: .venv/bin/python content/compact_recitations.py
