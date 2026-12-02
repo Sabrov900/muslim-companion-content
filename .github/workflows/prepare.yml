@@ -1,0 +1,23 @@
+name: Stage original recitations
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        reciter: [husary-warsh-murattal, yassin-warsh-murattal, kouchi-warsh-murattal, qazabri-warsh-murattal]
+    steps:
+      - name: Read preparation script
+        run: git clone --depth 1 https://github.com/Sabrov900/muslim-companion-content.git content
+      - name: Install recording inspector
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Validate and stage originals in draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RECITER: ${{ matrix.reciter }}
+        run: python3 content/stage_originals.py
