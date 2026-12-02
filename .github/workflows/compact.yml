@@ -20,7 +20,9 @@ jobs:
     steps:
       - run: git clone --depth 1 https://github.com/Sabrov900/muslim-companion-content.git content
       - name: Install pinned audio wheels
-        run: python3 -m venv .venv && .venv/bin/pip install --only-binary=:all: numpy==2.2.6 imageio-ffmpeg==0.6.0 av==16.0.1
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --only-binary=:all: numpy==2.2.6 imageio-ffmpeg==0.6.0 av==16.0.1
       - env:
           GH_TOKEN: ${{ github.token }}
           RECITER: ${{ matrix.reciter }}
