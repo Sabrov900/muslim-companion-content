@@ -19,7 +19,15 @@ jobs:
         reciter: ${{ fromJSON(inputs.reciter == 'all' && '["husary-warsh-murattal","yassin-warsh-murattal","kouchi-warsh-murattal","qazabri-warsh-murattal","bilal-ainaoui-warsh-azraq"]' || format('["{0}"]', inputs.reciter)) }}
     steps:
       - run: git clone --depth 1 https://github.com/Sabrov900/muslim-companion-content.git content
-      - run: command -v ffmpeg || (sudo timeout 180 apt-get update -qq && sudo timeout 600 apt-get install -y ffmpeg)
+      - name: Install audio tools from Ubuntu's primary mirror
+        run: |
+          if ! command -v ffmpeg; then
+            for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources; do
+              if [ -f "$source" ]; then sudo sed -i 's/azure.archive.ubuntu.com/archive.ubuntu.com/g' "$source"; fi
+            done
+            sudo timeout 180 apt-get update -qq
+            sudo timeout 300 apt-get install -y --no-install-recommends ffmpeg
+          fi
       - run: python3 -m venv .venv && .venv/bin/pip install numpy
       - env:
           GH_TOKEN: ${{ github.token }}
