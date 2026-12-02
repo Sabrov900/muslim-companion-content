@@ -6,6 +6,8 @@ RECITER=next(r for r in CATALOG['reciters'] if r['id']==os.environ['RECITER'])
 assert RECITER['serverUrl'].startswith('https://cdn.mp3quran.net/audio/')
 REPO='Sabrov900/muslim-companion-content'
 OUT=ROOT/'staging';OUT.mkdir(exist_ok=True)
+release=json.loads(subprocess.check_output(['gh','release','view','content-v1','--repo',REPO,'--json','isDraft']))
+assert release['isDraft'], 'Published versions are immutable; create a new version instead.'
 
 def upload(path):
     subprocess.run(['gh','release','upload','content-v1',str(path),'--repo',REPO,'--clobber'],check=True)
