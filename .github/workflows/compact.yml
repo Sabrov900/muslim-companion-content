@@ -1,19 +1,25 @@
 name: Prepare compact recordings
 on:
   workflow_dispatch:
+    inputs:
+      reciter:
+        description: Collection to prepare
+        type: choice
+        default: all
+        options: [all, husary-warsh-murattal, yassin-warsh-murattal, kouchi-warsh-murattal, qazabri-warsh-murattal, bilal-ainaoui-warsh-azraq]
 permissions:
   contents: write
 jobs:
   compact:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        reciter: [husary-warsh-murattal, yassin-warsh-murattal, kouchi-warsh-murattal, qazabri-warsh-murattal, bilal-ainaoui-warsh-azraq]
+        reciter: ${{ fromJSON(inputs.reciter == 'all' && '["husary-warsh-murattal","yassin-warsh-murattal","kouchi-warsh-murattal","qazabri-warsh-murattal","bilal-ainaoui-warsh-azraq"]' || format('["{0}"]', inputs.reciter)) }}
     steps:
       - run: git clone --depth 1 https://github.com/Sabrov900/muslim-companion-content.git content
-      - run: command -v ffmpeg || (sudo timeout 180 apt-get update -qq && sudo timeout 180 apt-get install -y ffmpeg)
+      - run: command -v ffmpeg || (sudo timeout 180 apt-get update -qq && sudo timeout 600 apt-get install -y ffmpeg)
       - run: python3 -m venv .venv && .venv/bin/pip install numpy
       - env:
           GH_TOKEN: ${{ github.token }}
