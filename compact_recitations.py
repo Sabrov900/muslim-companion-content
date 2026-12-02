@@ -1,13 +1,16 @@
 """Pinned original -> AAC mono derivative, with duration/acoustic checks.
 Run manually on a standard public runner. No Actions artifact storage.
 """
-import concurrent.futures, hashlib, json, os, pathlib, subprocess, time, urllib.request
+import concurrent.futures, hashlib, json, os, pathlib, subprocess, time, urllib.request, sys
 import numpy as np
 ROOT=pathlib.Path(__file__).resolve().parent
 MANIFEST=json.loads((ROOT/'downloads-v1.json').read_text())
 CATALOG=json.loads((ROOT/'catalog.json').read_text())
 RID=os.environ['RECITER']; REPO='Sabrov900/muslim-companion-content'; TAG='content-v2'
-assert json.loads(subprocess.check_output(['gh','release','view',TAG,'--repo',REPO,'--json','isDraft']))['isDraft']
+release=json.loads(subprocess.check_output(['gh','release','view',TAG,'--repo',REPO,'--json','isDraft,assets']))
+assert release['isDraft']
+if any(a['name']==RID+'.manifest.json' for a in release['assets']):
+    print('Already verified complete:',RID);sys.exit(0)
 OUT=ROOT/'compact'; OUT.mkdir(exist_ok=True)
 
 def run(*args):return subprocess.check_output(args)
@@ -51,10 +54,17 @@ def prepare(entry):
         target=source;checks=[]
     else:
         target=OUT/(source.stem+'-compact.m4a')
-        subprocess.run(['ffmpeg','-v','error','-y','-i',str(source),'-map','0:a:0','-vn','-c:a','aac','-b:a','64k','-ac','1','-movflags','+faststart',str(target)],check=True)
-        assert abs(probe(target)-duration)<=.06, 'Duration changed'
-        assert target.stat().st_size < entry['bytes'], 'Encoding did not save space'
-        checks=[compare(source,target,t) for t in [0,max(0,duration/2-4),max(0,duration-12)]]
+        try:
+            subprocess.run(['ffmpeg','-v','error','-y','-i',str(source),'-map','0:a:0','-vn','-c:a','aac','-b:a','64k','-ac','1','-movflags','+faststart',str(target)],check=True)
+            assert abs(probe(target)-duration)<=.06, 'Duration changed'
+            assert target.stat().st_size < entry['bytes'], 'Encoding did not save space'
+            checks=[compare(source,target,t) for t in [0,max(0,duration/2-4),max(0,duration-12)]]
+        except AssertionError as error:
+            # Never relax acceptance thresholds to force a smaller collection.
+            # Keep the pinned original for this surah when a derivative fails.
+            print('Preserving original after failed derivative check:',entry['file'],str(error),flush=True)
+            if target.exists():target.unlink()
+            target=source;checks=[]
     result={**entry,'file':target.name,'bytes':target.stat().st_size,'sha256':digest(target),'originalSha256':entry['sha256'],'originalBytes':entry['bytes'],'encoding':'original' if target==source else 'AAC-LC 64 kbps mono','durationSeconds':duration,'timingChecks':checks}
     upload(target);print('Verified',target.name,flush=True)
     source.unlink()
