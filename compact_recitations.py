@@ -3,6 +3,9 @@ Run manually on a standard public runner. No Actions artifact storage.
 """
 import concurrent.futures, hashlib, json, os, pathlib, subprocess, time, urllib.request, sys
 import numpy as np
+import av
+from imageio_ffmpeg import get_ffmpeg_exe
+FFMPEG=get_ffmpeg_exe()
 ROOT=pathlib.Path(__file__).resolve().parent
 MANIFEST=json.loads((ROOT/'downloads-v1.json').read_text())
 CATALOG=json.loads((ROOT/'catalog.json').read_text())
@@ -16,9 +19,12 @@ OUT=ROOT/'compact'; OUT.mkdir(exist_ok=True)
 def run(*args):return subprocess.check_output(args)
 def digest(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
-def probe(p):return float(run('ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(p)))
+def probe(p):
+    with av.open(str(p)) as media:
+        assert media.duration is not None, 'Missing duration'
+        return media.duration / av.time_base
 def samples(p,t):
-    return np.frombuffer(run('ffmpeg','-v','error','-ss',str(t),'-i',str(p),'-t','8','-ac','1','-ar','8000','-f','f32le','-'),dtype=np.float32)
+    return np.frombuffer(run(FFMPEG,'-v','error','-ss',str(t),'-i',str(p),'-t','8','-ac','1','-ar','8000','-f','f32le','-'),dtype=np.float32)
 def compare(a,b,t):
     x=samples(a,t);y=samples(b,t);n=min(len(x),len(y));x=x[:n];y=y[:n]
     # Compare short-time energy envelopes: insensitive to lossy codec phase.
@@ -55,7 +61,7 @@ def prepare(entry):
     else:
         target=OUT/(source.stem+'-compact.m4a')
         try:
-            subprocess.run(['ffmpeg','-v','error','-y','-i',str(source),'-map','0:a:0','-vn','-c:a','aac','-b:a','64k','-ac','1','-movflags','+faststart',str(target)],check=True)
+            subprocess.run([FFMPEG,'-v','error','-y','-i',str(source),'-map','0:a:0','-vn','-c:a','aac','-b:a','64k','-ac','1','-movflags','+faststart',str(target)],check=True)
             assert abs(probe(target)-duration)<=.06, 'Duration changed'
             assert target.stat().st_size < entry['bytes'], 'Encoding did not save space'
             checks=[compare(source,target,t) for t in [0,max(0,duration/2-4),max(0,duration-12)]]
