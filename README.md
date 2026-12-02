@@ -35,12 +35,24 @@ The preparation workflow is manual-only and uses free standard public runners.
 It stores no GitHub Actions artifacts or caches. It only stages draft releases;
 published recording versions must not be replaced.
 
-## Complete collection sizes
+## Collection sizes (decimal MB)
 
-- `husary-warsh-murattal`: 1224.7 MiB
-- `yassin-warsh-murattal`: 1217.1 MiB
-- `kouchi-warsh-murattal`: 1464.3 MiB
-- `qazabri-warsh-murattal`: 1737.4 MiB
-- `bilal-ainaoui-warsh-azraq`: 873.5 MiB
+| Reciter ID | Original v1 | Compact v2 | Reduction |
+|---|---:|---:|---:|
+| husary-warsh-murattal | 1284.2 MB | 1032.4 MB | 19.6% |
+| yassin-warsh-murattal | 1276.2 MB | 848.6 MB | 33.5% |
+| kouchi-warsh-murattal | 1535.5 MB | 788.8 MB | 48.6% |
+| qazabri-warsh-murattal | 1821.8 MB | 951.5 MB | 47.8% |
+| bilal-ainaoui-warsh-azraq | 915.9 MB | 915.9 MB | 0.0% |
 
-The release manifest records byte sizes and SHA-256 hashes for every recording.
+Content-v1 preserves all original files. Content-v2 uses AAC-LC 64 kbps mono
+only for recordings that pass duration and acoustic comparison checks. Original
+files are retained whenever a derivative fails; Bilal remains unchanged because
+it is already compact. Timing coordinates and canonical Quran text are unchanged.
+Receipts and the release manifest pin each original/derivative hash. Automated
+checks do not replace qualified listening or scholarly review.
+
+The app preserves complete original collections already installed. Users choose
+a full reciter download; nothing streams implicitly. Published versions are
+immutable. Preparation workflows are manual, use standard public runners and
+store no Actions artifacts or caches.
